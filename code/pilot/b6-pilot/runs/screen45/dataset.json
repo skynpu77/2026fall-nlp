@@ -1,0 +1,11 @@
+{
+  "data_seed": 2028,
+  "revision": "0530c78699ea5e8eb5530600900e1f328b48acad",
+  "candidate_hash": "410ce657cb458dbfb6970b6d34a4ebd29b39f01571e4fb68c22f4d2c4744b8fb",
+  "excluded": [
+    "exact test questions",
+    "earlier frozen splits and pilots",
+    "diagram markup or references"
+  ],
+  "per_level": 48
+}

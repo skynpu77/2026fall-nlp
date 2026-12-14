@@ -1,0 +1,16 @@
+{
+  "seed": 3041,
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "data_revisions": {
+    "openai/gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+    "DigitalLearningGmbH/MATH-lighteval": "0530c78699ea5e8eb5530600900e1f328b48acad"
+  },
+  "source": "96 frozen MATH Level 4/5 training-prefix candidates",
+  "train_mix": "12 independently shortlisted + 12 initial 4/4",
+  "dev_mix": "16 initial 4/4 + 4 initial 1–2/4 + 6 initial 3/4 + 6 initial 0/4",
+  "hashes": {
+    "pilot": "18c8aae7bb04d370b9433b35624e8f1962dd65d65344ab6fc2594436805e6422",
+    "dev": "ff68028ac36c160618aa99c9aa47aaeca7a45a82ea1da232e67aa5e1a6b40180"
+  }
+}

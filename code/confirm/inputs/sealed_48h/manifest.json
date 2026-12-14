@@ -1,0 +1,73 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "weights_sha256": "08faf1e950173bb44c11d26df28c55da7237dc55c77dbc1cbae4a5d7584540d9",
+  "seed": 267303,
+  "source_files": {
+    "math_train.parquet": {
+      "repo": "DigitalLearningGmbH/MATH-lighteval",
+      "revision": "0530c78699ea5e8eb5530600900e1f328b48acad",
+      "sha256": "eca6e667f4305dd5e5ba09b4fd55e7f3174a0fbe361cdfd4c44758b593a76933",
+      "filename": "data/train-00000-of-00001.parquet"
+    },
+    "math_test.parquet": {
+      "repo": "DigitalLearningGmbH/MATH-lighteval",
+      "revision": "0530c78699ea5e8eb5530600900e1f328b48acad",
+      "sha256": "7dca8d6e41af88ecf82f2b5f36eb5530e083aaaa86ee325f62bd5c31535178c6",
+      "filename": "data/test-00000-of-00001.parquet"
+    },
+    "math500.jsonl": {
+      "repo": "HuggingFaceH4/MATH-500",
+      "revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+      "sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+      "filename": "test.jsonl"
+    }
+  },
+  "svamp": {
+    "revision": "78e727689e1c1bebfc4be39c446898e8e10b0518",
+    "sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e"
+  },
+  "prior_inputs": {
+    "dev.jsonl": "ec7e51b2f0dc2832a185db6dc9576080ec8dbefae509f14b5102cf9b72b23c2f",
+    "prior.jsonl": "4d10bd0a0d52c25a52b27fd7ba13f6c04f04e2799ac175e2ee45e354ad052d78",
+    "prior_members.json": "41fa5f21db7bb5ede2043bf8339f7d4144d74deca785d2dc6ba007eacfcaa31d"
+  },
+  "hashes": {
+    "hard": "41f11a07e97015614a8919bec804e8880239cffd98d10c84240e542d01e36590",
+    "easy": "c7e97b9f8c6cfe67ae91279049bb16367dfa44d5070d0011b3b418f791f2a289",
+    "svamp": "eba81ffb5d3f906788ba32741ebf5ba9d8f6be40e8f573a1c7de5549eca5f176",
+    "dev": "b4a515a4d4b1309fcc99e87deb126d64f8f0c89312168c97aa2ceb14df8071db",
+    "candidates": "ece51eb70dd5da38ae2fa40f4a051970f89cd46f1cc10cb19b2a66ca7b501be0"
+  },
+  "counts": {
+    "hard": 320,
+    "easy": 171,
+    "svamp": 900,
+    "dev": 96,
+    "candidates": 5412
+  },
+  "hard_sources": {
+    "math500-test:L4": 81,
+    "math-test:L4": 79,
+    "math500-test:L5": 85,
+    "math-test:L5": 75
+  },
+  "rejection_counts": {
+    "math500:prior_or_selected_exact": 116,
+    "math500:unusable_or_visual": 43,
+    "math500:near_duplicate": 4,
+    "math_test:prior_or_selected_exact": 23,
+    "math_test:source_exact_overlap": 1,
+    "math_test:unusable_or_visual": 13,
+    "math_test:near_duplicate": 1,
+    "svamp:prior_or_selected_exact": 100,
+    "train:prior_or_selected_exact": 1453,
+    "train:unusable_or_visual": 604,
+    "train:near_duplicate": 15,
+    "train:unparseable_gold": 13,
+    "train:source_exact_overlap": 1
+  },
+  "near_rule": "same-normalized token trigram Jaccard >= .70 and text similarity >= .92; exclude conservatively",
+  "near_duplicates_hash": "f03e3ba7a18f11e1b2b3c2f2ffb3015d98777994f46561ee89504e1d45939e3e",
+  "rejected_hash": "afff4171cfed9fe5b40b742e67b7766ea7596237c5bbd43013f197748ab55973"
+}

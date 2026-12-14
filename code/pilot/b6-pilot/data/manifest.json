@@ -1,0 +1,17 @@
+{
+  "seed": 2026,
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "data_revisions": {
+    "openai/gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+    "DigitalLearningGmbH/MATH-lighteval": "0530c78699ea5e8eb5530600900e1f328b48acad"
+  },
+  "skipped": {
+    "math": 4
+  },
+  "hashes": {
+    "train": "1ec930363c0a23883f629e83ed670a485db94ba88e59f17bebc3411caffd79b8",
+    "dev": "8708f05b1ae2d14c9277ca1f1b8b392670e15a8d22a1a1c447a702f06c9b670d",
+    "pilot": "06f5d6a537510b7cbdcf55ac9097f94f450d488a9341e4a536b69cf062e761cf"
+  }
+}

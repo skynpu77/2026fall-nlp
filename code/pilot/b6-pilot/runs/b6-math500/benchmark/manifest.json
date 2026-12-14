@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "data_revisions": {
+    "HuggingFaceH4/MATH-500": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be"
+  },
+  "source_size": 500,
+  "source_sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+  "seed": 24547,
+  "level_counts": {
+    "1": 16,
+    "2": 16,
+    "3": 16,
+    "4": 26,
+    "5": 26
+  },
+  "sample_basis": "input availability and official level only",
+  "excluded_counts": {
+    "duplicate_or_visual_prompt": 43
+  },
+  "hashes": {
+    "dev": "1854d34dcb0d2429b3ff8401b8033f3aea76d94bd2bf395e962501e0ca29d077"
+  },
+  "name": "100-problem MATH-500 text subset"
+}

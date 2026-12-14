@@ -1,0 +1,185 @@
+{
+  "per_seed": {
+    "41": {
+      "grpo": {
+        "questions": 100,
+        "responses": 200,
+        "correct": 181,
+        "pass1": 0.905,
+        "mean_tokens": 200.66,
+        "truncated": 0,
+        "pass2": 0.93,
+        "extract_failures": 0
+      },
+      "dr": {
+        "questions": 100,
+        "responses": 200,
+        "correct": 185,
+        "pass1": 0.925,
+        "mean_tokens": 203.435,
+        "truncated": 0,
+        "pass2": 0.95,
+        "extract_failures": 0
+      },
+      "fixed": {
+        "questions": 100,
+        "responses": 200,
+        "correct": 183,
+        "pass1": 0.915,
+        "mean_tokens": 201.755,
+        "truncated": 0,
+        "pass2": 0.94,
+        "extract_failures": 0
+      },
+      "gated": {
+        "questions": 100,
+        "responses": 200,
+        "correct": 184,
+        "pass1": 0.92,
+        "mean_tokens": 198.92,
+        "truncated": 0,
+        "pass2": 0.94,
+        "extract_failures": 0
+      }
+    },
+    "73": {
+      "grpo": {
+        "questions": 100,
+        "responses": 200,
+        "correct": 183,
+        "pass1": 0.915,
+        "mean_tokens": 198.685,
+        "truncated": 0,
+        "pass2": 0.93,
+        "extract_failures": 0
+      },
+      "dr": {
+        "questions": 100,
+        "responses": 200,
+        "correct": 183,
+        "pass1": 0.915,
+        "mean_tokens": 203.58,
+        "truncated": 0,
+        "pass2": 0.93,
+        "extract_failures": 0
+      },
+      "fixed": {
+        "questions": 100,
+        "responses": 200,
+        "correct": 182,
+        "pass1": 0.91,
+        "mean_tokens": 199.5,
+        "truncated": 0,
+        "pass2": 0.93,
+        "extract_failures": 0
+      },
+      "gated": {
+        "questions": 100,
+        "responses": 200,
+        "correct": 184,
+        "pass1": 0.92,
+        "mean_tokens": 199.795,
+        "truncated": 0,
+        "pass2": 0.94,
+        "extract_failures": 0
+      }
+    }
+  },
+  "two_seed_mean": {
+    "grpo": {
+      "questions": 100,
+      "responses": 400,
+      "correct": 364,
+      "pass1": 0.91,
+      "mean_tokens": 199.6725,
+      "truncated": 0,
+      "pass2": 0.93,
+      "extract_failures": 0
+    },
+    "dr": {
+      "questions": 100,
+      "responses": 400,
+      "correct": 368,
+      "pass1": 0.92,
+      "mean_tokens": 203.5075,
+      "truncated": 0,
+      "pass2": 0.94,
+      "extract_failures": 0
+    },
+    "fixed": {
+      "questions": 100,
+      "responses": 400,
+      "correct": 365,
+      "pass1": 0.9125,
+      "mean_tokens": 200.6275,
+      "truncated": 0,
+      "pass2": 0.935,
+      "extract_failures": 0
+    },
+    "gated": {
+      "questions": 100,
+      "responses": 400,
+      "correct": 368,
+      "pass1": 0.92,
+      "mean_tokens": 199.3575,
+      "truncated": 0,
+      "pass2": 0.94,
+      "extract_failures": 0
+    }
+  },
+  "paired_contrasts": {
+    "gated_minus_fixed": {
+      "pass1": {
+        "mean": 0.0075,
+        "paired_question_bootstrap95": [
+          -0.005,
+          0.0225
+        ]
+      },
+      "mean_tokens": {
+        "mean": -1.27,
+        "paired_question_bootstrap95": [
+          -4.1125,
+          1.2325
+        ]
+      }
+    },
+    "fixed_minus_dr": {
+      "pass1": {
+        "mean": -0.0075,
+        "paired_question_bootstrap95": [
+          -0.02,
+          0.0
+        ]
+      },
+      "mean_tokens": {
+        "mean": -2.88,
+        "paired_question_bootstrap95": [
+          -5.48,
+          -0.1925
+        ]
+      }
+    },
+    "dr_minus_grpo": {
+      "pass1": {
+        "mean": 0.01,
+        "paired_question_bootstrap95": [
+          0.0025,
+          0.02
+        ]
+      },
+      "mean_tokens": {
+        "mean": 3.835,
+        "paired_question_bootstrap95": [
+          1.4,
+          6.7625
+        ]
+      }
+    }
+  },
+  "primary": "gated minus fixed",
+  "inference_cap": 2048,
+  "inference_seed": 35128,
+  "samples_per_question_per_checkpoint": 2,
+  "uncertainty": "question bootstrap conditional on the two observed training seeds"
+}

@@ -1,0 +1,33 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "weights_sha256": "08faf1e950173bb44c11d26df28c55da7237dc55c77dbc1cbae4a5d7584540d9",
+  "arm": "E",
+  "reward": "fixed",
+  "lambda_value": 0.15581165965841248,
+  "scale": 128,
+  "seed": 41,
+  "cap": 2048,
+  "steps": 96,
+  "group": 8,
+  "learning_rate": 1e-05,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "epsilon": 0.2,
+  "beta": 0.0,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "optimizer": "adamw_torch",
+  "save_interval": 32,
+  "iterations": 2,
+  "microbatch": 1,
+  "manifest_hash": "a5fa0d45f48a0679dc3149270ec6e7d447449f3c307ebe6abc45dd49e62bfdf0",
+  "telemetry": true,
+  "deterministic_cuda": true,
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "gpu_gib": 47.37,
+    "torch": "2.12.1+cu130",
+    "cuda": "13.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "model": {
+    "model.safetensors": "08faf1e950173bb44c11d26df28c55da7237dc55c77dbc1cbae4a5d7584540d9",
+    "config.json": "a48e6ab280ad87a25f06da604d486aa819b9c1bc467dae7c25fe5d05c57f5511",
+    "generation_config.json": "6cdbb935125f725b568855b396e182b00c9c736fdfab1ef3970087f4ee5cac3f",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "d743761ff02297cc5cdf38a612b0f78d5cdf5ceb3f251ab1d25ad353d24b1887",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "adapters": {
+    "41": {
+      "dr": "2038972b471ba9542d394dd943028900837e1cf5726f3d106f63a94b941bec2a",
+      "grpo": "8b986f1fdb0eefa18bfb278af93d99d1ebe6a86602df9249afbe0b3c112fe313",
+      "fixed": "e256eebc06f1fa2a2516c21f6798e55f819c56c88aba33dfd05f1a55893da992",
+      "gated": "b8a02cf86646cdc653101e103f6da7d34e630af41e942bf767b3abab532b972f"
+    },
+    "73": {
+      "grpo": "5af8d0cbf79d577143c3956c820f443711b00eb791e0f88c0e67373335918ca7",
+      "dr": "60ae146904ea77322b5a6deb0d854eae3e20c9b356719a22a8b0f63631316f11",
+      "fixed": "7b73dfc9193d316f099bf19dd47485a391961ec4f645914cfb97bb55a777b5c8",
+      "gated": "2a4dfd0f41e00f362e8050e698e9899e5054254b8c4c39509993b669291de6b0"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "dataset_revision": "0530c78699ea5e8eb5530600900e1f328b48acad",
+  "pool_hash": "8c2ee1940507bf18df4eed4c9e0d8bb892682e4ff7c330b269df74dfd85b7148",
+  "initial_candidates": 128,
+  "extra_candidates_only_if_needed": 64,
+  "cap": 2048,
+  "screen": {
+    "seed": 7849,
+    "draws": 4,
+    "batch": 8
+  },
+  "backup_screen": {
+    "seed": 7850,
+    "draws": 4,
+    "batch": 8
+  }
+}

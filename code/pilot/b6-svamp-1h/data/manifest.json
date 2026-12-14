@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "dataset": "SVAMP",
+  "source_commit": "78e727689e1c1bebfc4be39c446898e8e10b0518",
+  "source_url": "https://raw.githubusercontent.com/arkilpatel/SVAMP/78e727689e1c1bebfc4be39c446898e8e10b0518/SVAMP.json",
+  "source_sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+  "source_count": 1000,
+  "eligible_after_exact_deduplication": 1000,
+  "count": 100,
+  "selection_seed": 6128,
+  "overlap_exclusion_inputs": {
+    "b6-four-arm-math500-results.zip/data-cdtrial-expanded48/pilot.jsonl": "d391e21b4b5b2b21a48aeed1882f0707e240627f652c0f86f304ec3855077585",
+    "b6-four-arm-math500-results.zip/runs/b6-math500/benchmark/dev.jsonl": "69113e9af0132000051223e6f12ca38caed586eed84ce4fcba2b7cc25b3638fd",
+    "b6-two-seed-results.zip/data-cdtrial/pilot.jsonl": "d0438c0574ca847d758578752c6f713361ed2d315279527ae66d6ce4a1c75f2a",
+    "b6-two-seed-results.zip/data-cdtrial/dev.jsonl": "3a7801c8be1fc7c08529db53b0536973e4f26bffc9f8fefd49344738f9ef4734",
+    "b6-two-seed-results.zip/runs/cdtrial-replication/benchmark/dev.jsonl": "ec7e51b2f0dc2832a185db6dc9576080ec8dbefae509f14b5102cf9b72b23c2f",
+    "b6-aligned2048-results.zip/runs/screen45/candidates.json": "2acbe4336f90b63a2b635fd6615369e26df63ed670c356e16a59b3270286611d",
+    "b6-level34-results.zip/data-level34/pilot.jsonl": "e2746944dbd87a9e71c8b058ee3272041be9922be91040dc57d458de1c224ce0",
+    "b6-pilot.zip/b6-pilot/data/train.jsonl": "cb3d7334fd1c814fc34a4c26c613d5428928701a3639b08ce6fa114e5a3676ba",
+    "b6-pilot.zip/b6-pilot/data/dev.jsonl": "42c818c4678efa457458527d489bc7cec88148ea423968255e121a653ce75c98"
+  },
+  "hashes": {
+    "dev": "fa8978aa176d04375b22a801a5d706b8e955278eb4012a54aa7ca157ced87426"
+  }
+}

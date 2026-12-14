@@ -1,0 +1,38 @@
+
+64 problems, 128 paired problem-seed cells
+Pass@8 by cell: {'D only': 6, 'E only': 3, 'both': 102, 'neither': 17}
+Pass@8 by problem, in seed order 41, 73: {('D only', 'E only'): 1, ('D only', 'both'): 2, ('D only', 'neither'): 1, ('E only', 'neither'): 1, ('both', 'D only'): 1, ('both', 'E only'): 1, ('both', 'both'): 49, ('neither', 'D only'): 1, ('neither', 'neither'): 7}
+Tokens on problems no adapter solved / all tokens: 238620 / 1307994
+D correct = 0 n, mean tokens, token share: 344 813.2761627906976 0.42610254473233705
+D correct = 1 n, mean tokens, token share: 680 554.125 0.573897455267663
+D prefix errors recovered at full budget by earlier status: {'missing': 11}
+D Pass@1 by prefix: {512: 0.2958984375, 1024: 0.6533203125, 2048: 0.6640625}
+D gate active by cap: {512: 33, 1024: 83, 2048: 84}
+D 512 to 2048, off->on, on->off, any weight change: 51 0 63
+D 1024 to 2048, off->on, on->off, any weight change: 1 0 5
+E correct = 0 n, mean tokens, token share: 349 810.243553008596 0.434088808790615
+E correct = 1 n, mean tokens, token share: 675 546.1437037037037 0.565911191209385
+E prefix errors recovered at full budget by earlier status: {'missing': 9}
+E Pass@1 by prefix: {512: 0.302734375, 1024: 0.650390625, 2048: 0.6591796875}
+E gate active by cap: {512: 35, 1024: 82, 2048: 82}
+E 512 to 2048, off->on, on->off, any weight change: 47 0 60
+E 1024 to 2048, off->on, on->off, any weight change: 0 0 2
+
+256 problems, 512 paired problem-seed cells
+Pass@8 by cell: {'D only': 7, 'E only': 12, 'both': 413, 'neither': 80}
+Pass@8 by problem, in seed order 41, 73: {('D only', 'E only'): 2, ('D only', 'both'): 1, ('E only', 'D only'): 2, ('E only', 'E only'): 1, ('E only', 'both'): 1, ('E only', 'neither'): 1, ('both', 'D only'): 2, ('both', 'E only'): 3, ('both', 'both'): 201, ('both', 'neither'): 2, ('neither', 'E only'): 1, ('neither', 'both'): 2, ('neither', 'neither'): 37}
+Tokens on problems no adapter solved / all tokens: 969441 / 5544094
+D correct = 0 n, mean tokens, token share: 1574 825.3119440914867 0.46965709606335654
+D correct = 1 n, mean tokens, token share: 2522 581.639175257732 0.5303429039366435
+D prefix errors recovered at full budget by earlier status: {'missing': 160}
+D Pass@1 by prefix: {512: 0.283203125, 1024: 0.57666015625, 2048: 0.61572265625}
+D gate active by cap: {512: 126, 1024: 284, 2048: 306}
+D 512 to 2048, off->on, on->off, any weight change: 180 0 225
+D 1024 to 2048, off->on, on->off, any weight change: 22 0 46
+E correct = 0 n, mean tokens, token share: 1550 838.3477419354839 0.46773384820667213
+E correct = 1 n, mean tokens, token share: 2546 580.8012568735271 0.5322661517933279
+E prefix errors recovered at full budget by earlier status: {'missing': 151}
+E Pass@1 by prefix: {512: 0.288818359375, 1024: 0.584716796875, 2048: 0.62158203125}
+E gate active by cap: {512: 131, 1024: 286, 2048: 305}
+E 512 to 2048, off->on, on->off, any weight change: 174 0 220
+E 1024 to 2048, off->on, on->off, any weight change: 19 0 40

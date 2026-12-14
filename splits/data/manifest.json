@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "weights_sha256": "08faf1e950173bb44c11d26df28c55da7237dc55c77dbc1cbae4a5d7584540d9",
+  "parent_hashes": {
+    "hard": "41f11a07e97015614a8919bec804e8880239cffd98d10c84240e542d01e36590",
+    "easy": "c7e97b9f8c6cfe67ae91279049bb16367dfa44d5070d0011b3b418f791f2a289",
+    "svamp": "eba81ffb5d3f906788ba32741ebf5ba9d8f6be40e8f573a1c7de5549eca5f176",
+    "dev": "b4a515a4d4b1309fcc99e87deb126d64f8f0c89312168c97aa2ceb14df8071db"
+  },
+  "parent_manifest_sha256": "53fc300670599b726215112f800332525f2a961213b300a8ddd2bea15c27fc54",
+  "pilot_hash": "a5fa0d45f48a0679dc3149270ec6e7d447449f3c307ebe6abc45dd49e62bfdf0",
+  "counts": {
+    "hard": 64,
+    "easy": 32,
+    "svamp": 64,
+    "dev": 96
+  },
+  "hashes": {
+    "hard": "bc30ed5ae8353c94f5067de1abf046f71e9cf15fc761c7c634e7163bcb4e4d67",
+    "easy": "895b4e833c9c2054adb382c5280c00d88766ad197f3efed22bf9ac31c69030a3",
+    "svamp": "1a9ce85b30488d2a150df9b3821202b9a5d40ebd9133fd6f932d1e8dc1018590",
+    "dev": "b4a515a4d4b1309fcc99e87deb126d64f8f0c89312168c97aa2ceb14df8071db"
+  }
+}

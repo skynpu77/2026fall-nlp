@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "data_revisions": {
+    "openai/gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+    "DigitalLearningGmbH/MATH-lighteval": "0530c78699ea5e8eb5530600900e1f328b48acad"
+  },
+  "initial_hash": "18c8aae7bb04d370b9433b35624e8f1962dd65d65344ab6fc2594436805e6422",
+  "hashes": {
+    "pilot": "a5fa0d45f48a0679dc3149270ec6e7d447449f3c307ebe6abc45dd49e62bfdf0"
+  },
+  "screened": 192,
+  "selected_new": 24,
+  "older_rows": 24,
+  "total_groups": 48,
+  "medium": 24,
+  "easy": 24
+}

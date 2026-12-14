@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "seed": 2027,
+  "data_revisions": {
+    "DigitalLearningGmbH/MATH-lighteval": "0530c78699ea5e8eb5530600900e1f328b48acad"
+  },
+  "counts": {
+    "3": 32,
+    "4": 32
+  },
+  "exclusions": [
+    "original frozen train and dev",
+    "exact normalized question matches in MATH test"
+  ],
+  "skipped": {
+    "level3_duplicate_or_excluded": 366,
+    "level3_missing_box": 2
+  },
+  "hashes": {
+    "pilot": "894c4db7d402f4b7b3fb46b20ea7ca2dca73ba63d6bec89e29f744f19b74fa17"
+  }
+}

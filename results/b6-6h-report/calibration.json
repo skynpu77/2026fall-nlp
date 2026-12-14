@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen2.5-Math-1.5B-Instruct",
+  "revision": "aafeb0fc6f22cbf0eaeed126eff8be45b0360a35",
+  "weights_sha256": "08faf1e950173bb44c11d26df28c55da7237dc55c77dbc1cbae4a5d7584540d9",
+  "hashes": {
+    "train": "a5fa0d45f48a0679dc3149270ec6e7d447449f3c307ebe6abc45dd49e62bfdf0"
+  },
+  "questions": 48,
+  "parent_pilot_hash": "a5fa0d45f48a0679dc3149270ec6e7d447449f3c307ebe6abc45dd49e62bfdf0",
+  "raw_fixed_lambda_02": 60.196875000000006,
+  "raw_gated_lambda_02": 46.896874999999994,
+  "lambda_E": 0.15581165965841248,
+  "calibration_config_sha256": "d3a2f6e56361132cfc3c31ba0d7f90f67089be336a8288d2295af378a3d2a787"
+}

@@ -1,0 +1,268 @@
+{
+  "lambda_E": 0.15581165965841248,
+  "buckets": [
+    "0-4",
+    "5-7",
+    "8"
+  ],
+  "source": {
+    "calibration": {
+      "histogram": [
+        4,
+        8,
+        5,
+        8,
+        3,
+        9,
+        8,
+        8,
+        43
+      ],
+      "groups": [
+        28,
+        25,
+        43
+      ],
+      "sign_mismatches": 0,
+      "D_signs_minus_zero_plus": [
+        372,
+        32,
+        364
+      ],
+      "C": {
+        "deductions": [
+          3.8875000000000006,
+          19.871875,
+          36.43750000000001
+        ],
+        "abs_centered_change": [
+          5.977343749999999,
+          15.938671875000002,
+          17.797265624999998
+        ],
+        "penalized": 455,
+        "active_groups": 84,
+        "mean_gap_in_mixed_groups": 0.904014668367347,
+        "total": 60.196875000000006,
+        "all_correct_share": 0.6053055079686446,
+        "total_abs_centered_change": 39.71328125
+      },
+      "D": {
+        "deductions": [
+          0.0,
+          10.459375000000001,
+          36.43750000000001
+        ],
+        "abs_centered_change": [
+          0.0,
+          7.671972656250001,
+          17.797265624999998
+        ],
+        "penalized": 425,
+        "active_groups": 68,
+        "mean_gap_in_mixed_groups": 0.9663084608843537,
+        "total": 46.89687500000001,
+        "all_correct_share": 0.7769707469847404,
+        "total_abs_centered_change": 25.46923828125
+      },
+      "E": {
+        "deductions": [
+          3.0285891346103933,
+          15.48134912137258,
+          28.38693674401702
+        ],
+        "abs_centered_change": [
+          4.656699250181694,
+          12.417154587973057,
+          13.865107472064313
+        ],
+        "penalized": 455,
+        "active_groups": 84,
+        "mean_gap_in_mixed_groups": 0.9252218308772661,
+        "total": 46.896874999999994,
+        "all_correct_share": 0.6053055079686445,
+        "total_abs_centered_change": 30.938961310219064
+      },
+      "reallocated_fraction": 0.17166523901609598,
+      "centered_reduction_relative": 0.17679077762582895
+    },
+    "D": {
+      "histogram": [
+        4,
+        9,
+        7,
+        4,
+        9,
+        10,
+        1,
+        9,
+        43
+      ],
+      "groups": [
+        33,
+        20,
+        43
+      ],
+      "sign_mismatches": 0,
+      "D_signs_minus_zero_plus": [
+        390,
+        32,
+        346
+      ],
+      "C": {
+        "deductions": [
+          5.546875000000001,
+          15.470312499999997,
+          36.49531249999999
+        ],
+        "abs_centered_change": [
+          7.705078124999999,
+          12.159765625,
+          18.3625
+        ],
+        "penalized": 442,
+        "active_groups": 83,
+        "mean_gap_in_mixed_groups": 0.9129772534013606,
+        "total": 57.51249999999999,
+        "all_correct_share": 0.6345631384481634,
+        "total_abs_centered_change": 38.22734375
+      },
+      "D": {
+        "deductions": [
+          0.0,
+          8.426562500000001,
+          36.49531249999999
+        ],
+        "abs_centered_change": [
+          0.0,
+          5.8944335937500005,
+          18.3625
+        ],
+        "penalized": 400,
+        "active_groups": 63,
+        "mean_gap_in_mixed_groups": 0.9734943664965986,
+        "total": 44.92187499999999,
+        "all_correct_share": 0.8124173913043478,
+        "total_abs_centered_change": 24.256933593750002
+      },
+      "E": {
+        "deductions": [
+          4.321338998338783,
+          12.052275330296423,
+          28.431976051887027
+        ],
+        "abs_centered_change": [
+          6.002705052269895,
+          9.473166315442818,
+          14.30545800238799
+        ],
+        "penalized": 442,
+        "active_groups": 83,
+        "mean_gap_in_mixed_groups": 0.9322042071221626,
+        "total": 44.80559038052223,
+        "all_correct_share": 0.6345631384481634,
+        "total_abs_centered_change": 29.781329370100703
+      }
+    },
+    "E": {
+      "histogram": [
+        6,
+        8,
+        6,
+        5,
+        6,
+        9,
+        6,
+        3,
+        47
+      ],
+      "groups": [
+        31,
+        18,
+        47
+      ],
+      "sign_mismatches": 0,
+      "D_signs_minus_zero_plus": [
+        386,
+        48,
+        334
+      ],
+      "C": {
+        "deductions": [
+          5.20625,
+          12.832812500000003,
+          40.485937500000006
+        ],
+        "abs_centered_change": [
+          7.4097656249999995,
+          11.544531250000002,
+          19.794140625000004
+        ],
+        "penalized": 447,
+        "active_groups": 82,
+        "mean_gap_in_mixed_groups": 0.9077280592469547,
+        "total": 58.525000000000006,
+        "all_correct_share": 0.6917716787697565,
+        "total_abs_centered_change": 38.74843750000001
+      },
+      "D": {
+        "deductions": [
+          0.0,
+          5.4859375,
+          40.485937500000006
+        ],
+        "abs_centered_change": [
+          0.0,
+          4.6384765625,
+          19.794140625000004
+        ],
+        "penalized": 413,
+        "active_groups": 65,
+        "mean_gap_in_mixed_groups": 0.9785334475359911,
+        "total": 45.971875000000004,
+        "all_correct_share": 0.8806675277003603,
+        "total_abs_centered_change": 24.432617187500004
+      },
+      "E": {
+        "deductions": [
+          4.0559722654830495,
+          9.997509068551109,
+          31.540905573508798
+        ],
+        "abs_centered_change": [
+          5.772639398555521,
+          8.993862870204536,
+          15.42078951146628
+        ],
+        "penalized": 447,
+        "active_groups": 82,
+        "mean_gap_in_mixed_groups": 0.9281147788568265,
+        "total": 45.594386907542955,
+        "all_correct_share": 0.6917716787697565,
+        "total_abs_centered_change": 30.18729178022634
+      }
+    }
+  },
+  "calibration_on_off_switches": [
+    "math-train-4003",
+    "math-train-4664",
+    "math-train-5491",
+    "math-train-7050"
+  ],
+  "die_problem": [
+    {
+      "correct": 3,
+      "shortest": 745,
+      "longest": 979,
+      "gold": "12",
+      "max_deduction": 0.0
+    },
+    {
+      "correct": 5,
+      "shortest": 664,
+      "longest": 1059,
+      "gold": "12",
+      "max_deduction": 0.05
+    }
+  ]
+}
