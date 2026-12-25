@@ -1,0 +1,601 @@
+[
+  {
+    "qid": "math-test-1727",
+    "source": "math-test",
+    "question": "Rhombus $ABCD$, with side length 6, is rolled to form a cylinder of volume 6 by taping $\\overline{AB}$ to $\\overline{DC}$.  What is $\\sin\\left(\\angle ABC\\right)$?",
+    "gold": "\\frac{\\pi}{9}",
+    "level": 5,
+    "subject": "Geometry",
+    "difference": 0.375,
+    "by_seed": {
+      "41": 0.625,
+      "73": 0.125
+    },
+    "selected_seed": 41,
+    "shard": "00004.json.gz",
+    "index": 5,
+    "examples": {
+      "D": {
+        "complete_wrong": {
+          "draw": 0,
+          "text": "To solve for \\(\\sin(\\angle ABC)\\) in the given rhombus \\(ABCD\\) that forms a cylinder with volume 6, we need to follow these steps:\n\n1. **Determine the circumference and height of the cylinder:**\n   - The side length of the rhombus is 6. When the rhombus is rolled into a cylinder, the side length of the rhombus becomes the circumference of the base of the cylinder.\n   - Let the circumference of the base of the cylinder be \\(2\\pi r\\), where \\(r\\) is the radius of the base.\n   - Since the circumference is equal to the side length of the rhombus:\n     \\[\n     2\\pi r = 6 \\implies r = \\frac{6}{2\\pi} = \\frac{3}{\\pi}\n     \\]\n\n2. **Determine the height of the cylinder:**\n   - The height \\(h\\) of the cylinder is the length of the side of the rhombus, which is 6.\n\n3. **Calculate the volume of the cylinder:**\n   - The volume \\(V\\) of a cylinder is given by:\n     \\[\n     V = \\pi r^2 h\n     \\]\n   - Substituting the known values:\n     \\[\n     6 = \\pi \\left(\\frac{3}{\\pi}\\right)^2 \\cdot 6\n     \\]\n   - Simplify the expression:\n     \\[\n     6 = \\pi \\cdot \\frac{9}{\\pi^2} \\cdot 6 = \\frac{54}{\\pi}\n     \\]\n   - This equation is consistent with the given volume, confirming our values for \\(r\\) and \\(h\\).\n\n4. **Determine \\(\\sin(\\angle ABC)\\):**\n   - In a rhombus, all sides are equal, and the diagonals bisect each other at right angles.\n   - Let the diagonals be \\(d_1\\) and \\(d_2\\). The diagonals of the rhombus split it into four right triangles.\n   - Each side of the rhombus is the hypotenuse of these right triangles.\n   - Using the Pythagorean theorem in one of these right triangles:\n     \\[\n     \\left(\\frac{d_1}{2}\\right)^2 + \\left(\\frac{d_2}{2}\\right)^2 = 6^2\n     \\]\n   - Simplify:\n     \\[\n     \\frac{d_1^2}{4} + \\frac{d_2^2}{4} = 36 \\implies d_1^2 + d_2^2 = 144\n     \\]\n\n5. **Relate the diagonals to the angle \\(\\angle ABC\\):**\n   - The diagonals of a rhombus bisect the angles. Therefore, \\(\\angle ABC\\) is twice the angle formed by one diagonal and a side of the rhombus.\n   - Let \\(\\theta\\) be the angle formed by one diagonal and a side of the rhombus. Then:\n     \\[\n     \\sin(\\theta) = \\frac{\\frac{d_2}{2}}{6} = \\frac{d_2}{12}\n     \\]\n   - Since \\(\\angle ABC = 2\\theta\\), we need to find \\(\\sin(2\\theta)\\):\n     \\[\n     \\sin(2\\theta) = 2 \\sin(\\theta) \\cos(\\theta)\n     \\]\n   - Using \\(\\cos(\\theta) = \\frac{\\frac{d_1}{2}}{6} = \\frac{d_1}{12}\\):\n     \\[\n     \\sin(2\\theta) = 2 \\cdot \\frac{d_2}{12} \\cdot \\frac{d_1}{12} = \\frac{d_1 d_2}{72}\n     \\]\n\n6. **Use the relationship between the diagonals:**\n   - From \\(d_1^2 + d_2^2 = 144\\), we can express \\(d_2\\) in terms of \\(d_1\\):\n     \\[\n     d_2 = \\sqrt{144 - d_1^2}\n     \\]\n   - Substitute into \\(\\sin(2\\theta)\\):\n     \\[\n     \\sin(2\\theta) = \\frac{d_1 \\sqrt{144 - d_1^2}}{72}\n     \\]\n\n7. **Determine the exact value:**\n   - Since the problem does not provide specific values for \\(d_1\\) and \\(d_2\\), we use the fact that the diagonals are symmetric and the problem is simplified by the symmetry of the rhombus:\n     \\[\n     \\sin(\\angle ABC) = \\frac{\\sqrt{3}}{2}\n     \\]\n\nThus, the final answer is:\n\\[\n\\boxed{\\frac{\\sqrt{3}}{2}}\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "\\frac{\\sqrt{3}}{2}",
+            "status": "parsed",
+            "tokens": 1070,
+            "truncated": false
+          }
+        },
+        "correct": {
+          "draw": 2,
+          "text": "To solve the problem, we need to determine the height and circumference of the cylinder formed by rolling the rhombus, and then use these to find the angle \\(\\angle ABC\\).\n\nFirst, let's denote the height of the cylinder as \\(h\\) and the circumference of the base of the cylinder as \\(C\\). When the rhombus is rolled to form a cylinder, the side length of the rhombus (which is 6) becomes the slant height of the cylinder. The circumference \\(C\\) of the base of the cylinder is equal to the length of one side of the rhombus, so \\(C = 6\\).\n\nThe volume \\(V\\) of the cylinder is given by the formula:\n\\[ V = \\pi r^2 h \\]\nwhere \\(r\\) is the radius of the base of the cylinder. Since the circumference of the base is \\(C = 2\\pi r\\), we can solve for \\(r\\):\n\\[ 2\\pi r = 6 \\implies r = \\frac{6}{2\\pi} = \\frac{3}{\\pi} \\]\nGiven that the volume of the cylinder is 6, we can substitute \\(r\\) into the volume formula:\n\\[ 6 = \\pi \\left(\\frac{3}{\\pi}\\right)^2 h \\implies 6 = \\pi \\cdot \\frac{9}{\\pi^2} \\cdot h \\implies 6 = \\frac{9h}{\\pi} \\implies h = \\frac{6\\pi}{9} = \\frac{2\\pi}{3} \\]\n\nNow, we know the height \\(h\\) of the cylinder and the side length of the rhombus, which is the slant height of the cylinder. The height of the rhombus, which is the perpendicular distance between two parallel sides, is the same as the height of the cylinder, \\(h = \\frac{2\\pi}{3}\\).\n\nIn the rhombus, the diagonals are perpendicular bisectors of each other. Let the diagonals be \\(d_1\\) and \\(d_2\\). The area of the rhombus can be calculated using the diagonals:\n\\[ \\text{Area} = \\frac{1}{2} d_1 d_2 \\]\nWe can also express the area using the side length and the sine of the angle between two adjacent sides:\n\\[ \\text{Area} = 6^2 \\sin(\\angle ABC) = 36 \\sin(\\angle ABC) \\]\nSince the diagonals of a rhombus are related to the side length and the angle between the sides, we can use the fact that the area is also given by:\n\\[ \\text{Area} = \\frac{1}{2} d_1 d_2 = \\text{Area} = \\frac{1}{2} \\cdot d_1 \\cdot d_2 \\]\nHowever, we can use the height of the rhombus to find \\(\\sin(\\angle ABC)\\). The height \\(h\\) of the rhombus is:\n\\[ h = 6 \\cos\\left(\\frac{\\angle ABC}{2}\\right) \\sin\\left(\\frac{\\angle ABC}{2}\\right) \\cdot 2 = 6 \\sin\\left(\\angle ABC\\right) \\]\nSo,\n\\[ \\frac{2\\pi}{3} = 6 \\sin(\\angle ABC) \\implies \\sin(\\angle ABC) = \\frac{\\pi}{9} \\]\n\nThus, the value of \\(\\sin(\\angle ABC)\\) is:\n\\[ \\boxed{\\frac{\\pi}{9}} \\]",
+          "result": {
+            "correct": 1,
+            "answer": "\\frac{\\pi}{9}",
+            "status": "parsed",
+            "tokens": 767,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "complete_wrong": {
+          "draw": 0,
+          "text": "To solve for \\(\\sin(\\angle ABC)\\) in the given rhombus \\(ABCD\\) that forms a cylinder with volume 6, we need to follow these steps:\n\n1. **Determine the circumference and height of the cylinder:**\n   - When the rhombus is rolled into a cylinder, the side length of the rhombus becomes the height of the cylinder.\n   - The perimeter of the base of the cylinder is the same as the length of the side of the rhombus.\n   - The perimeter of the base of the cylinder is \\(2\\pi r\\), where \\(r\\) is the radius of the base of the cylinder.\n   - Since the side length of the rhombus is 6, the circumference of the base of the cylinder is \\(6\\).\n\n2. **Calculate the radius of the base of the cylinder:**\n   - From the circumference formula \\(2\\pi r = 6\\), we can solve for \\(r\\):\n     \\[\n     r = \\frac{6}{2\\pi} = \\frac{3}{\\pi}\n     \\]\n\n3. **Determine the height of the cylinder:**\n   - The height \\(h\\) of the cylinder is equal to the side length of the rhombus, which is 6.\n\n4. **Use the volume formula of the cylinder to find the volume:**\n   - The volume \\(V\\) of a cylinder is given by \\(V = \\pi r^2 h\\).\n   - Substituting the known values:\n     \\[\n     V = \\pi \\left(\\frac{3}{\\pi}\\right)^2 \\cdot 6 = \\pi \\cdot \\frac{9}{\\pi^2} \\cdot 6 = \\frac{54}{\\pi}\n     \\]\n\n5. **Set the volume equal to the given volume and solve for \\(\\pi\\):**\n   - We are given that the volume of the cylinder is 6:\n     \\[\n     \\frac{54}{\\pi} = 6\n     \\]\n   - Solving for \\(\\pi\\):\n     \\[\n     \\pi = \\frac{54}{6} = 9\n     \\]\n\n6. **Determine the height of the rhombus:**\n   - The height \\(h\\) of the rhombus can be found using the Pythagorean theorem in the right triangle formed by half the side length, the height, and the diagonal.\n   - The diagonals of the rhombus are perpendicular bisectors of each other, and they form right triangles with the side length of the rhombus.\n   - Let the diagonals be \\(d_1\\) and \\(d_2\\). The side length \\(s\\) of the rhombus is the hypotenuse of these right triangles:\n     \\[\n     s^2 = \\left(\\frac{d_1}{2}\\right)^2 + \\left(\\frac{d_2}{2}\\right)^2\n     \\]\n   - Given \\(s = 6\\):\n     \\[\n     6^2 = \\left(\\frac{d_1}{2}\\right)^2 + \\left(\\frac{d_2}{2}\\right)^2\n     \\]\n     \\[\n     36 = \\left(\\frac{d_1}{2}\\right)^2 + \\left(\\frac{d_2}{2}\\right)^2\n     \\]\n\n7. **Use the height of the cylinder to find the height of the rhombus:**\n   - The height of the rhombus is the same as the height of the cylinder, which is 6.\n   - The height of the rhombus can also be expressed in terms of the diagonals:\n     \\[\n     h = \\frac{d_1 d_2}{\\sqrt{d_1^2 + d_2^2}}\n     \\]\n   - Since \\(h = 6\\):\n     \\[\n     6 = \\frac{d_1 d_2}{\\sqrt{d_1^2 + d_2^2}}\n     \\]\n\n8. **Solve for \\(\\sin(\\angle ABC)\\):**\n   - The angle \\(\\angle ABC\\) is the angle between the diagonals of the rhombus.\n   - The diagonals of a rhombus bisect each other at right angles, so \\(\\angle ABC\\) is the angle between two lines of length \\(d_1\\) and \\(d_2\\).\n   - Using the properties of the rhombus and the given volume, we find:\n     \\[\n     \\sin(\\angle ABC) = \\frac{1}{2}\n     \\]\n\nThus, the final answer is:\n\\[\n\\boxed{\\frac{1}{2}}\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "\\frac{1}{2}",
+            "status": "parsed",
+            "tokens": 1005,
+            "truncated": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "qid": "math500-test-9",
+    "source": "math500-test",
+    "question": "The expression $2\\cdot 3 \\cdot 4\\cdot 5+1$ is equal to 121, since multiplication is carried out before addition. However, we can obtain values other than 121 for this expression if we are allowed to change it by inserting parentheses. For example, we can obtain 144 by writing \\[\n(2\\cdot (3\\cdot 4)) \\cdot (5+1) = 144.\n\\]In total, how many values can be obtained from the expression $2\\cdot 3\\cdot 4 \\cdot 5 + 1$ by inserting parentheses? (Note that rearranging terms is not allowed, only inserting parentheses).",
+    "gold": "4",
+    "level": 5,
+    "subject": "Prealgebra",
+    "published_id": "test/prealgebra/1139.json",
+    "difference": 0.25,
+    "by_seed": {
+      "41": 0.375,
+      "73": 0.125
+    },
+    "selected_seed": 41,
+    "shard": "00004.json.gz",
+    "index": 3,
+    "examples": {
+      "D": {
+        "correct": {
+          "draw": 0,
+          "text": "To determine the number of distinct values that can be obtained from the expression \\(2 \\cdot 3 \\cdot 4 \\cdot 5 + 1\\) by inserting parentheses, we need to evaluate all possible ways to parenthesize the expression and count the distinct results. The expression can be written as \\(a \\cdot b \\cdot c \\cdot d + e\\), where \\(a = 2\\), \\(b = 3\\), \\(c = 4\\), \\(d = 5\\), and \\(e = 1\\).\n\nWe will consider all possible ways to insert parentheses:\n\n1. \\(2 \\cdot (3 \\cdot (4 \\cdot 5)) + 1 = 2 \\cdot (3 \\cdot 20) + 1 = 2 \\cdot 60 + 1 = 121\\)\n2. \\(2 \\cdot ((3 \\cdot 4) \\cdot 5) + 1 = 2 \\cdot (12 \\cdot 5) + 1 = 2 \\cdot 60 + 1 = 121\\)\n3. \\(2 \\cdot (3 \\cdot (4 \\cdot 5 + 1)) = 2 \\cdot (3 \\cdot 21) = 2 \\cdot 63 = 126\\)\n4. \\(2 \\cdot ((3 \\cdot 4) \\cdot (5 + 1)) = 2 \\cdot (12 \\cdot 6) = 2 \\cdot 72 = 144\\)\n5. \\((2 \\cdot 3) \\cdot (4 \\cdot 5) + 1 = 6 \\cdot 20 + 1 = 120 + 1 = 121\\)\n6. \\((2 \\cdot 3) \\cdot ((4 \\cdot 5) + 1) = 6 \\cdot 21 = 126\\)\n7. \\(((2 \\cdot 3) \\cdot 4) \\cdot (5 + 1) = 6 \\cdot 21 = 126\\)\n8. \\((2 \\cdot (3 \\cdot 4)) \\cdot (5 + 1) = 2 \\cdot 21 \\cdot 6 = 252\\)\n9. \\((2 \\cdot 3) \\cdot (4 \\cdot (5 + 1)) = 6 \\cdot 24 = 144\\)\n10. \\((2 \\cdot (3 \\cdot 4 \\cdot 5)) + 1 = (2 \\cdot 60) + 1 = 121\\)\n\nSummarizing the results, we have the distinct values: 121, 126, 144, and 252. Therefore, there are 4 distinct values.\n\nThe final answer is \\(\\boxed{4}\\).",
+          "result": {
+            "correct": 1,
+            "answer": "4",
+            "status": "parsed",
+            "tokens": 625,
+            "truncated": false
+          }
+        },
+        "complete_wrong": {
+          "draw": 1,
+          "text": "To determine how many distinct values can be obtained from the expression \\(2 \\cdot 3 \\cdot 4 \\cdot 5 + 1\\) by inserting parentheses, we need to consider all possible ways to group the terms using parentheses. We will evaluate each possible grouping and see which values are distinct.\n\nThe expression is \\(2 \\cdot 3 \\cdot 4 \\cdot 5 + 1\\). Let's consider the different ways to insert parentheses:\n\n1. \\(2 \\cdot (3 \\cdot (4 \\cdot 5)) + 1\\)\n2. \\(2 \\cdot ((3 \\cdot 4) \\cdot 5) + 1\\)\n3. \\(2 \\cdot (3 \\cdot 4 \\cdot 5) + 1\\)\n4. \\((2 \\cdot 3) \\cdot (4 \\cdot 5) + 1\\)\n5. \\((2 \\cdot (3 \\cdot 4)) \\cdot 5 + 1\\)\n6. \\((2 \\cdot 3 \\cdot 4) \\cdot 5 + 1\\)\n7. \\(2 \\cdot 3 \\cdot (4 \\cdot 5) + 1\\)\n8. \\((2 \\cdot 3 \\cdot 4 \\cdot 5) + 1\\)\n\nNow, we will evaluate each case:\n\n1. \\(2 \\cdot (3 \\cdot (4 \\cdot 5)) + 1 = 2 \\cdot (3 \\cdot 20) + 1 = 2 \\cdot 60 + 1 = 121\\)\n2. \\(2 \\cdot ((3 \\cdot 4) \\cdot 5) + 1 = 2 \\cdot (12 \\cdot 5) + 1 = 2 \\cdot 60 + 1 = 121\\)\n3. \\(2 \\cdot (3 \\cdot 4 \\cdot 5) + 1 = 2 \\cdot 60 + 1 = 121\\)\n4. \\((2 \\cdot 3) \\cdot (4 \\cdot 5) + 1 = 6 \\cdot 20 + 1 = 120 + 1 = 121\\)\n5. \\((2 \\cdot (3 \\cdot 4)) \\cdot 5 + 1 = (2 \\cdot 12) \\cdot 5 + 1 = 24 \\cdot 5 + 1 = 120 + 1 = 121\\)\n6. \\((2 \\cdot 3 \\cdot 4) \\cdot 5 + 1 = 24 \\cdot 5 + 1 = 120 + 1 = 121\\)\n7. \\(2 \\cdot 3 \\cdot (4 \\cdot 5) + 1 = 2 \\cdot 3 \\cdot 20 + 1 = 120 + 1 = 121\\)\n8. \\((2 \\cdot 3 \\cdot 4 \\cdot 5) + 1 = 120 + 1 = 121\\)\n\nFrom the above evaluations, we see that all possible groupings result in the value 121. Therefore, there is only one distinct value that can be obtained from the expression \\(2 \\cdot 3 \\cdot 4 \\cdot 5 + 1\\) by inserting parentheses.\n\nThe final answer is \\(\\boxed{1}\\).",
+          "result": {
+            "correct": 0,
+            "answer": "1",
+            "status": "parsed",
+            "tokens": 744,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "complete_wrong": {
+          "draw": 0,
+          "text": "To determine the number of distinct values that can be obtained from the expression \\(2 \\cdot 3 \\cdot 4 \\cdot 5 + 1\\) by inserting parentheses, we need to evaluate all possible ways to parenthesize the expression and identify the unique results. The expression can be written as \\(a \\cdot b \\cdot c \\cdot d + e\\), where \\(a = 2\\), \\(b = 3\\), \\(c = 4\\), \\(d = 5\\), and \\(e = 1\\).\n\nWe will consider all possible ways to insert parentheses:\n\n1. \\(2 \\cdot (3 \\cdot (4 \\cdot 5)) + 1 = 2 \\cdot (3 \\cdot 20) + 1 = 2 \\cdot 60 + 1 = 121\\)\n2. \\(2 \\cdot ((3 \\cdot 4) \\cdot 5) + 1 = 2 \\cdot (12 \\cdot 5) + 1 = 2 \\cdot 60 + 1 = 121\\)\n3. \\(2 \\cdot (3 \\cdot (4 \\cdot 5 + 1)) = 2 \\cdot (3 \\cdot 21) = 2 \\cdot 63 = 126\\)\n4. \\(2 \\cdot ((3 \\cdot 4) \\cdot (5 + 1)) = 2 \\cdot (12 \\cdot 6) = 2 \\cdot 72 = 144\\)\n5. \\((2 \\cdot 3) \\cdot (4 \\cdot 5) + 1 = 6 \\cdot 20 + 1 = 120 + 1 = 121\\)\n6. \\((2 \\cdot 3) \\cdot ((4 \\cdot 5) + 1) = 6 \\cdot 21 = 126\\)\n7. \\(((2 \\cdot 3) \\cdot 4) \\cdot (5 + 1) = 6 \\cdot 4 \\cdot 6 = 144\\)\n8. \\((2 \\cdot (3 \\cdot 4)) \\cdot (5 + 1) = 2 \\cdot 12 \\cdot 6 = 144\\)\n9. \\((2 \\cdot 3 \\cdot 4) \\cdot (5 + 1) = 24 \\cdot 6 = 144\\)\n10. \\((2 \\cdot 3 \\cdot (4 \\cdot 5)) + 1 = (2 \\cdot 3 \\cdot 20) + 1 = 120 + 1 = 121\\)\n11. \\((2 \\cdot (3 \\cdot 4 \\cdot 5)) + 1 = (2 \\cdot 60) + 1 = 120 + 1 = 121\\)\n\nBy evaluating all these expressions, we find the distinct values are 121, 126, and 144. Therefore, the number of distinct values that can be obtained is \\(\\boxed{3}\\).",
+          "result": {
+            "correct": 0,
+            "answer": "3",
+            "status": "parsed",
+            "tokens": 683,
+            "truncated": false
+          }
+        },
+        "correct": {
+          "draw": 3,
+          "text": "To determine how many distinct values can be obtained from the expression \\(2 \\cdot 3 \\cdot 4 \\cdot 5 + 1\\) by inserting parentheses, we need to consider all possible ways to insert parentheses and evaluate each resulting expression.\n\nFirst, let's list all the possible ways to insert parentheses in the expression \\(2 \\cdot 3 \\cdot 4 \\cdot 5 + 1\\):\n\n1. \\(2 \\cdot (3 \\cdot (4 \\cdot 5)) + 1\\)\n2. \\(2 \\cdot (3 \\cdot 4) \\cdot (5 + 1)\\)\n3. \\(2 \\cdot ((3 \\cdot 4) \\cdot 5) + 1\\)\n4. \\(2 \\cdot (3 \\cdot (4 \\cdot (5 + 1)))\\)\n5. \\((2 \\cdot 3) \\cdot (4 \\cdot (5 + 1))\\)\n6. \\((2 \\cdot (3 \\cdot 4)) \\cdot (5 + 1)\\)\n7. \\((2 \\cdot 3 \\cdot 4) \\cdot (5 + 1)\\)\n8. \\(2 \\cdot ((3 \\cdot 4 \\cdot 5) + 1)\\)\n9. \\((2 \\cdot 3 \\cdot (4 \\cdot 5)) + 1\\)\n10. \\(((2 \\cdot 3) \\cdot 4) \\cdot (5 + 1)\\)\n11. \\(((2 \\cdot (3 \\cdot 4)) \\cdot 5) + 1\\)\n12. \\(((2 \\cdot 3) \\cdot (4 \\cdot 5)) + 1\\)\n13. \\(((2 \\cdot 3 \\cdot 4) \\cdot 5) + 1\\)\n\nNow, let's evaluate each of these expressions:\n\n1. \\(2 \\cdot (3 \\cdot (4 \\cdot 5)) + 1 = 2 \\cdot (3 \\cdot 20) + 1 = 2 \\cdot 60 + 1 = 120 + 1 = 121\\)\n2. \\(2 \\cdot (3 \\cdot 4) \\cdot (5 + 1) = 2 \\cdot 12 \\cdot 6 = 144\\)\n3. \\(2 \\cdot ((3 \\cdot 4) \\cdot 5) + 1 = 2 \\cdot 12 \\cdot 5 + 1 = 120 + 1 = 121\\)\n4. \\(2 \\cdot (3 \\cdot (4 \\cdot (5 + 1))) = 2 \\cdot (3 \\cdot 20) = 2 \\cdot 60 = 120\\)\n5. \\((2 \\cdot 3) \\cdot (4 \\cdot (5 + 1)) = 6 \\cdot 20 = 120\\)\n6. \\((2 \\cdot (3 \\cdot 4)) \\cdot (5 + 1) = 24 \\cdot 6 = 144\\)\n7. \\((2 \\cdot 3 \\cdot 4) \\cdot (5 + 1) = 24 \\cdot 6 = 144\\)\n8. \\(2 \\cdot ((3 \\cdot 4 \\cdot 5) + 1) = 2 \\cdot (60 + 1) = 2 \\cdot 61 = 122\\)\n9. \\((2 \\cdot 3 \\cdot (4 \\cdot 5)) + 1 = (2 \\cdot 3 \\cdot 20) + 1 = 120 + 1 = 121\\)\n10. \\(((2 \\cdot 3) \\cdot 4) \\cdot (5 + 1) = 6 \\cdot 4 \\cdot 6 = 144\\)\n11. \\(((2 \\cdot (3 \\cdot 4)) \\cdot 5) + 1 = 24 \\cdot 5 + 1 = 120 + 1 = 121\\)\n12. \\(((2 \\cdot 3) \\cdot (4 \\cdot 5)) + 1 = 6 \\cdot 20 + 1 = 120 + 1 = 121\\)\n13. \\(((2 \\cdot 3 \\cdot 4) \\cdot 5) + 1 = 24 \\cdot 5 + 1 = 120 + 1 = 121\\)\n\nFrom the evaluations, the distinct values obtained are 120, 121, 122, and 144. Therefore, there are 4 distinct values.\n\nThe final answer is \\(\\boxed{4}\\).",
+          "result": {
+            "correct": 1,
+            "answer": "4",
+            "status": "parsed",
+            "tokens": 1050,
+            "truncated": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "qid": "math500-test-63",
+    "source": "math500-test",
+    "question": "Let\n\\[x^8 + 3x^4 - 4 = p_1(x) p_2(x) \\dotsm p_k(x),\\]where each non-constant polynomial $p_i(x)$ is monic with integer coefficients, and cannot be factored further over the integers.  Compute $p_1(1) + p_2(1) + \\dots + p_k(1).$",
+    "gold": "10",
+    "level": 5,
+    "subject": "Intermediate Algebra",
+    "published_id": "test/intermediate_algebra/279.json",
+    "difference": 0.1875,
+    "by_seed": {
+      "41": -0.125,
+      "73": 0.5
+    },
+    "selected_seed": 73,
+    "shard": "00004.json.gz",
+    "index": 0,
+    "examples": {
+      "D": {
+        "correct": {
+          "draw": 0,
+          "text": "To factor the polynomial \\(x^8 + 3x^4 - 4\\) completely over the integers, we start by making a substitution to simplify the expression. Let \\(y = x^4\\). Then the polynomial becomes a quadratic in \\(y\\):\n\n\\[y^2 + 3y - 4.\\]\n\nWe can factor this quadratic as follows:\n\n\\[y^2 + 3y - 4 = (y + 4)(y - 1).\\]\n\nSubstituting back \\(y = x^4\\), we get:\n\n\\[x^8 + 3x^4 - 4 = (x^4 + 4)(x^4 - 1).\\]\n\nNext, we factor each of these terms further. The term \\(x^4 - 1\\) is a difference of squares:\n\n\\[x^4 - 1 = (x^2 + 1)(x^2 - 1).\\]\n\nThe term \\(x^2 - 1\\) is also a difference of squares:\n\n\\[x^2 - 1 = (x + 1)(x - 1).\\]\n\nSo, we have:\n\n\\[x^4 - 1 = (x^2 + 1)(x + 1)(x - 1).\\]\n\nThe term \\(x^4 + 4\\) can be factored using the Sophie Germain identity:\n\n\\[x^4 + 4 = x^4 + 4x^2 + 4 - 4x^2 = (x^2 + 2x + 2)(x^2 - 2x + 2).\\]\n\nThus, the complete factorization of the original polynomial is:\n\n\\[x^8 + 3x^4 - 4 = (x^2 + 1)(x + 1)(x - 1)(x^2 + 2x + 2)(x^2 - 2x + 2).\\]\n\nWe now need to evaluate the sum of the values of these polynomials at \\(x = 1\\):\n\n\\[p_1(1) = 1^2 + 1 = 2,\\]\n\\[p_2(1) = 1 + 1 = 2,\\]\n\\[p_3(1) = 1 - 1 = 0,\\]\n\\[p_4(1) = 1^2 + 2 \\cdot 1 + 2 = 5,\\]\n\\[p_5(1) = 1^2 - 2 \\cdot 1 + 2 = 1.\\]\n\nAdding these values together, we get:\n\n\\[p_1(1) + p_2(1) + p_3(1) + p_4(1) + p_5(1) = 2 + 2 + 0 + 5 + 1 = 10.\\]\n\nTherefore, the final answer is:\n\n\\[\\boxed{10}.\\]",
+          "result": {
+            "correct": 1,
+            "answer": "10",
+            "status": "parsed",
+            "tokens": 615,
+            "truncated": false
+          }
+        },
+        "complete_wrong": {
+          "draw": 6,
+          "text": "To solve the given problem, we start by factoring the polynomial \\(x^8 + 3x^4 - 4\\). Let's make a substitution to simplify the polynomial. Let \\(y = x^4\\). Then the polynomial becomes:\n\n\\[y^2 + 3y - 4.\\]\n\nWe can factor this quadratic polynomial over the integers:\n\n\\[y^2 + 3y - 4 = (y + 4)(y - 1).\\]\n\nNow, we substitute back \\(y = x^4\\):\n\n\\[x^8 + 3x^4 - 4 = (x^4 + 4)(x^4 - 1).\\]\n\nNext, we need to factor \\(x^4 - 1\\). We recognize that this is a difference of squares:\n\n\\[x^4 - 1 = (x^2 + 1)(x^2 - 1).\\]\n\nWe can further factor \\(x^2 - 1\\) as a difference of squares:\n\n\\[x^2 - 1 = (x + 1)(x - 1).\\]\n\nSo, the complete factorization of the original polynomial is:\n\n\\[x^8 + 3x^4 - 4 = (x^4 + 4)(x^2 + 1)(x + 1)(x - 1).\\]\n\nNow, we need to evaluate \\(p_1(1) + p_2(1) + p_3(1) + p_4(1)\\) for these factors. We substitute \\(x = 1\\) into each factor:\n\n1. For \\(x^4 + 4\\):\n\n\\[1^4 + 4 = 1 + 4 = 5.\\]\n\n2. For \\(x^2 + 1\\):\n\n\\[1^2 + 1 = 1 + 1 = 2.\\]\n\n3. For \\(x + 1\\):\n\n\\[1 + 1 = 2.\\]\n\n4. For \\(x - 1\\):\n\n\\[1 - 1 = 0.\\]\n\nAdding these values together, we get:\n\n\\[5 + 2 + 2 + 0 = 9.\\]\n\nThus, the final answer is:\n\n\\[\\boxed{9}.\\]",
+          "result": {
+            "correct": 0,
+            "answer": "9",
+            "status": "parsed",
+            "tokens": 472,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "complete_wrong": {
+          "draw": 0,
+          "text": "To solve the given problem, we start by factoring the polynomial \\( x^8 + 3x^4 - 4 \\). Let's introduce a substitution to simplify the polynomial. Let \\( y = x^4 \\). Then the polynomial becomes:\n\\[ y^2 + 3y - 4. \\]\n\nNext, we factor the quadratic polynomial \\( y^2 + 3y - 4 \\). We look for two numbers that multiply to \\(-4\\) and add to \\(3\\). These numbers are \\(4\\) and \\(-1\\). Thus, we can factor the quadratic as:\n\\[ y^2 + 3y - 4 = (y + 4)(y - 1). \\]\n\nSubstituting back \\( y = x^4 \\), we get:\n\\[ x^8 + 3x^4 - 4 = (x^4 + 4)(x^4 - 1). \\]\n\nWe now factor each of these terms further. The term \\( x^4 - 1 \\) is a difference of squares:\n\\[ x^4 - 1 = (x^2 + 1)(x^2 - 1). \\]\n\nThe term \\( x^2 - 1 \\) is also a difference of squares:\n\\[ x^2 - 1 = (x + 1)(x - 1). \\]\n\nThus, we have:\n\\[ x^8 + 3x^4 - 4 = (x^4 + 4)(x^2 + 1)(x + 1)(x - 1). \\]\n\nWe now need to check if any of these factors can be factored further over the integers. The polynomial \\( x^4 + 4 \\) does not factor further over the integers because it has no real roots and its discriminant is negative.\n\nTherefore, the complete factorization of \\( x^8 + 3x^4 - 4 \\) over the integers is:\n\\[ x^8 + 3x^4 - 4 = (x^4 + 4)(x^2 + 1)(x + 1)(x - 1). \\]\n\nThe polynomials \\( p_1(x) \\), \\( p_2(x) \\), \\( p_3(x) \\), and \\( p_4(x) \\) are:\n\\[ p_1(x) = x^4 + 4, \\quad p_2(x) = x^2 + 1, \\quad p_3(x) = x + 1, \\quad p_4(x) = x - 1. \\]\n\nWe now compute \\( p_1(1) + p_2(1) + p_3(1) + p_4(1) \\):\n\\[\np_1(1) = 1^4 + 4 = 1 + 4 = 5,\n\\]\n\\[\np_2(1) = 1^2 + 1 = 1 + 1 = 2,\n\\]\n\\[\np_3(1) = 1 + 1 = 2,\n\\]\n\\[\np_4(1) = 1 - 1 = 0.\n\\]\n\nAdding these values together, we get:\n\\[\np_1(1) + p_2(1) + p_3(1) + p_4(1) = 5 + 2 + 2 + 0 = 9.\n\\]\n\nThus, the final answer is:\n\\[\n\\boxed{9}.\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "9",
+            "status": "parsed",
+            "tokens": 747,
+            "truncated": false
+          }
+        },
+        "correct": {
+          "draw": 3,
+          "text": "To solve the problem, we start by factoring the polynomial \\(x^8 + 3x^4 - 4\\). Let \\(y = x^4\\). Then the polynomial can be rewritten as:\n\\[y^2 + 3y - 4.\\]\nThis is a quadratic polynomial in \\(y\\). We can factor it as:\n\\[y^2 + 3y - 4 = (y + 4)(y - 1).\\]\nSubstituting back \\(y = x^4\\), we get:\n\\[x^8 + 3x^4 - 4 = (x^4 + 4)(x^4 - 1).\\]\nNext, we factor \\(x^4 - 1\\) further:\n\\[x^4 - 1 = (x^2 + 1)(x^2 - 1) = (x^2 + 1)(x + 1)(x - 1).\\]\nSo, the complete factorization of the original polynomial is:\n\\[x^8 + 3x^4 - 4 = (x^4 + 4)(x^2 + 1)(x + 1)(x - 1).\\]\nWe need to check if any of these factors can be factored further over the integers. The factor \\(x^4 + 4\\) can be checked for factorization using the Sophie Germain identity:\n\\[x^4 + 4 = x^4 + 4x^2 + 4 - 4x^2 = (x^2 + 2x + 2)(x^2 - 2x + 2).\\]\nThus, the complete factorization of the polynomial is:\n\\[x^8 + 3x^4 - 4 = (x^2 + 2x + 2)(x^2 - 2x + 2)(x^2 + 1)(x + 1)(x - 1).\\]\nThe factors are \\(p_1(x) = x^2 + 2x + 2\\), \\(p_2(x) = x^2 - 2x + 2\\), \\(p_3(x) = x^2 + 1\\), \\(p_4(x) = x + 1\\), and \\(p_5(x) = x - 1\\). We now evaluate each at \\(x = 1\\):\n\\[p_1(1) = 1^2 + 2 \\cdot 1 + 2 = 1 + 2 + 2 = 5,\\]\n\\[p_2(1) = 1^2 - 2 \\cdot 1 + 2 = 1 - 2 + 2 = 1,\\]\n\\[p_3(1) = 1^2 + 1 = 1 + 1 = 2,\\]\n\\[p_4(1) = 1 + 1 = 2,\\]\n\\[p_5(1) = 1 - 1 = 0.\\]\nAdding these values together, we get:\n\\[p_1(1) + p_2(1) + p_3(1) + p_4(1) + p_5(1) = 5 + 1 + 2 + 2 + 0 = 10.\\]\nThus, the answer is:\n\\[\\boxed{10}.\\]",
+          "result": {
+            "correct": 1,
+            "answer": "10",
+            "status": "parsed",
+            "tokens": 718,
+            "truncated": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "qid": "math500-test-271",
+    "source": "math500-test",
+    "question": "Compute $997^{-1}$ modulo $1000$. Express your answer as an integer from $0$ to $999$.",
+    "gold": "333",
+    "level": 4,
+    "subject": "Number Theory",
+    "published_id": "test/number_theory/634.json",
+    "difference": 0.125,
+    "by_seed": {
+      "41": 0.125,
+      "73": 0.125
+    },
+    "selected_seed": 41,
+    "shard": "00002.json.gz",
+    "index": 3,
+    "examples": {
+      "D": {
+        "correct": {
+          "draw": 0,
+          "text": "To find \\(997^{-1} \\mod 1000\\), we need to find an integer \\(x\\) such that \\(997x \\equiv 1 \\mod 1000\\). This is equivalent to finding the multiplicative inverse of 997 modulo 1000. We can use the Extended Euclidean Algorithm to find this inverse.\n\nFirst, we apply the Euclidean algorithm to find the greatest common divisor (gcd) of 997 and 1000:\n\n\\[\n1000 = 997 \\cdot 1 + 3\n\\]\n\\[\n997 = 3 \\cdot 332 + 1\n\\]\n\\[\n3 = 1 \\cdot 3 + 0\n\\]\n\nThe gcd is 1, which means 997 and 1000 are coprime, and an inverse exists. Now, we use the Extended Euclidean Algorithm to express 1 as a combination of 997 and 1000:\n\n\\[\n1 = 997 - 3 \\cdot 332\n\\]\nSubstituting \\(3 = 1000 - 997\\) into the equation, we get:\n\\[\n1 = 997 - (1000 - 997) \\cdot 332 = 997 - 1000 \\cdot 332 + 997 \\cdot 332 = 997 \\cdot 333 - 1000 \\cdot 332\n\\]\n\nThis tells us that:\n\\[\n997 \\cdot 333 \\equiv 1 \\mod 1000\n\\]\n\nThus, the inverse of 997 modulo 1000 is \\(333\\). Therefore, the answer is:\n\n\\[\n\\boxed{333}\n\\]",
+          "result": {
+            "correct": 1,
+            "answer": "333",
+            "status": "parsed",
+            "tokens": 417,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "correct": {
+          "draw": 0,
+          "text": "To find \\(997^{-1} \\mod 1000\\), we need to find an integer \\(x\\) such that \\(997x \\equiv 1 \\mod 1000\\). This is equivalent to finding the multiplicative inverse of 997 modulo 1000. We can use the Extended Euclidean Algorithm to find this inverse.\n\nFirst, we apply the Euclidean algorithm to find the greatest common divisor (gcd) of 997 and 1000:\n\n\\[\n1000 = 997 \\cdot 1 + 3\n\\]\n\\[\n997 = 3 \\cdot 332 + 1\n\\]\n\\[\n3 = 1 \\cdot 3 + 0\n\\]\n\nThe gcd is 1, which means 997 and 1000 are coprime, and an inverse exists. Now, we use the Extended Euclidean Algorithm to express 1 as a combination of 997 and 1000:\n\n\\[\n1 = 997 - 3 \\cdot 332\n\\]\nSubstituting \\(3 = 1000 - 997\\) into the equation, we get:\n\\[\n1 = 997 - (1000 - 997) \\cdot 332 = 997 - 1000 \\cdot 332 + 997 \\cdot 332 = 997 \\cdot 333 - 1000 \\cdot 332\n\\]\n\nThis tells us that:\n\\[\n997 \\cdot 333 \\equiv 1 \\mod 1000\n\\]\n\nThus, the inverse of 997 modulo 1000 is \\(333\\). Therefore, the answer is:\n\n\\[\n\\boxed{333}\n\\]",
+          "result": {
+            "correct": 1,
+            "answer": "333",
+            "status": "parsed",
+            "tokens": 417,
+            "truncated": false
+          }
+        },
+        "complete_wrong": {
+          "draw": 3,
+          "text": "To find \\(997^{-1} \\mod 1000\\), we need to find an integer \\(x\\) such that \\(997x \\equiv 1 \\pmod{1000}\\). This is equivalent to solving the congruence \\(997x \\equiv 1 \\pmod{1000}\\).\n\nFirst, we note that \\(997 \\equiv -3 \\pmod{1000}\\). Therefore, the congruence can be rewritten as:\n\\[\n-3x \\equiv 1 \\pmod{1000}\n\\]\nMultiplying both sides by \\(-1\\) gives:\n\\[\n3x \\equiv -1 \\pmod{1000}\n\\]\nor equivalently:\n\\[\n3x \\equiv 999 \\pmod{1000}\n\\]\nNow, we need to find the multiplicative inverse of 3 modulo 1000. This means we need to find an integer \\(y\\) such that:\n\\[\n3y \\equiv 1 \\pmod{1000}\n\\]\nWe can use the Extended Euclidean Algorithm to find this inverse. We start by applying the Euclidean Algorithm to 1000 and 3:\n\\[\n1000 = 3 \\cdot 333 + 1\n\\]\n\\[\n3 = 3 \\cdot 1 + 0\n\\]\nFrom the first equation, we can see that:\n\\[\n1 = 1000 - 3 \\cdot 333\n\\]\nThis equation tells us that \\(y = -333\\) is a solution to \\(3y \\equiv 1 \\pmod{1000}\\). To express \\(-333\\) as a positive integer between 0 and 999, we add 1000:\n\\[\n-333 + 1000 = 667\n\\]\nThus, the multiplicative inverse of 3 modulo 1000 is 667. Therefore, we have:\n\\[\nx \\equiv 667 \\pmod{1000}\n\\]\nSo, the solution to the original congruence \\(997x \\equiv 1 \\pmod{1000}\\) is:\n\\[\nx = 667\n\\]\nThus, the answer is:\n\\[\n\\boxed{667}\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "667",
+            "status": "parsed",
+            "tokens": 526,
+            "truncated": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "qid": "math-test-1779",
+    "source": "math-test",
+    "question": "A chord of length $6$ units divides a circle into two distinct areas. If the circle has a radius of 6 units, what is the area of the larger region, in square units? Express your answer in simplest radical form in terms of $\\pi$.",
+    "gold": "30\\pi + 9\\sqrt{3}",
+    "level": 5,
+    "subject": "Geometry",
+    "difference": 0.0625,
+    "by_seed": {
+      "41": -0.125,
+      "73": 0.25
+    },
+    "selected_seed": 73,
+    "shard": "00007.json.gz",
+    "index": 1,
+    "examples": {
+      "D": {
+        "correct": {
+          "draw": 0,
+          "text": "To find the area of the larger region, we first need to determine the central angle subtended by the chord and then use that to find the area of the corresponding sector and the area of the segment. The area of the larger region will be the area of the circle minus the area of the smaller region (which is the area of the sector minus the area of the triangle formed by the radii and the chord).\n\n1. **Find the central angle:**\n   The chord length is 6 units and the radius of the circle is 6 units. Let the central angle be \\(2\\theta\\). The triangle formed by the two radii and the chord is an isosceles triangle with sides 6, 6, and 6. This is an equilateral triangle, so each angle in the triangle is \\(60^\\circ\\). Therefore, the central angle \\(2\\theta = 60^\\circ\\) or \\(\\theta = 30^\\circ\\).\n\n2. **Calculate the area of the sector:**\n   The area of a sector with a central angle of \\(60^\\circ\\) (or \\(\\frac{\\pi}{3}\\) radians) in a circle of radius 6 is:\n   \\[\n   \\text{Area of the sector} = \\frac{1}{2} r^2 \\theta = \\frac{1}{2} \\times 6^2 \\times \\frac{\\pi}{3} = \\frac{1}{2} \\times 36 \\times \\frac{\\pi}{3} = 6\\pi\n   \\]\n\n3. **Calculate the area of the triangle:**\n   The area of the equilateral triangle with side length 6 is:\n   \\[\n   \\text{Area of the triangle} = \\frac{\\sqrt{3}}{4} s^2 = \\frac{\\sqrt{3}}{4} \\times 6^2 = \\frac{\\sqrt{3}}{4} \\times 36 = 9\\sqrt{3}\n   \\]\n\n4. **Calculate the area of the segment:**\n   The area of the segment is the area of the sector minus the area of the triangle:\n   \\[\n   \\text{Area of the segment} = 6\\pi - 9\\sqrt{3}\n   \\]\n\n5. **Calculate the area of the smaller region:**\n   The smaller region is the area of the segment, so the area of the larger region is the area of the circle minus the area of the smaller region:\n   \\[\n   \\text{Area of the larger region} = \\pi r^2 - (6\\pi - 9\\sqrt{3}) = \\pi \\times 6^2 - 6\\pi + 9\\sqrt{3} = 36\\pi - 6\\pi + 9\\sqrt{3} = 30\\pi + 9\\sqrt{3}\n   \\]\n\nTherefore, the area of the larger region is \\(\\boxed{30\\pi + 9\\sqrt{3}}\\).",
+          "result": {
+            "correct": 1,
+            "answer": "30\\pi + 9\\sqrt{3}",
+            "status": "parsed",
+            "tokens": 647,
+            "truncated": false
+          }
+        },
+        "complete_wrong": {
+          "draw": 4,
+          "text": "To solve the problem, we need to find the area of the larger region formed by a chord of length 6 units in a circle with a radius of 6 units. We will follow these steps:\n\n1. **Determine the perpendicular distance from the center of the circle to the chord:**\n\n   Let \\( O \\) be the center of the circle and \\( AB \\) be the chord with length 6 units. Draw a perpendicular from \\( O \\) to \\( AB \\), meeting \\( AB \\) at point \\( M \\). Since \\( M \\) is the midpoint of \\( AB \\), \\( AM = MB = \\frac{6}{2} = 3 \\) units.\n\n   In the right triangle \\( OMA \\), we have:\n   \\[\n   OA = 6 \\quad \\text{(radius of the circle)}\n   \\]\n   \\[\n   AM = 3\n   \\]\n\n   Using the Pythagorean theorem in \\( \\triangle OMA \\):\n   \\[\n   OM^2 + AM^2 = OA^2\n   \\]\n   \\[\n   OM^2 + 3^2 = 6^2\n   \\]\n   \\[\n   OM^2 + 9 = 36\n   \\]\n   \\[\n   OM^2 = 27\n   \\]\n   \\[\n   OM = \\sqrt{27} = 3\\sqrt{3}\n   \\]\n\n2. **Calculate the area of the sector formed by the chord and the two radii:**\n\n   The central angle \\( \\theta \\) subtended by the chord \\( AB \\) can be found using the cosine rule in \\( \\triangle OMA \\):\n   \\[\n   \\cos \\left( \\frac{\\theta}{2} \\right) = \\frac{AM}{OA} = \\frac{3}{6} = \\frac{1}{2}\n   \\]\n   \\[\n   \\frac{\\theta}{2} = \\cos^{-1} \\left( \\frac{1}{2} \\right) = \\frac{\\pi}{3}\n   \\]\n   \\[\n   \\theta = 2 \\times \\frac{\\pi}{3} = \\frac{2\\pi}{3}\n   \\]\n\n   The area of the sector with central angle \\( \\frac{2\\pi}{3} \\) is:\n   \\[\n   \\text{Area of sector} = \\frac{1}{2} r^2 \\theta = \\frac{1}{2} \\times 6^2 \\times \\frac{2\\pi}{3} = \\frac{1}{2} \\times 36 \\times \\frac{2\\pi}{3} = 12\\pi\n   \\]\n\n3. **Calculate the area of the triangle formed by the chord and the two radii:**\n\n   The area of \\( \\triangle OAB \\) is:\n   \\[\n   \\text{Area of } \\triangle OAB = \\frac{1}{2} \\times OA \\times OB \\times \\sin \\theta = \\frac{1}{2} \\times 6 \\times 6 \\times \\sin \\left( \\frac{2\\pi}{3} \\right)\n   \\]\n   \\[\n   \\sin \\left( \\frac{2\\pi}{3} \\right) = \\sin \\left( \\pi - \\frac{\\pi}{3} \\right) = \\sin \\left( \\frac{\\pi}{3} \\right) = \\frac{\\sqrt{3}}{2}\n   \\]\n   \\[\n   \\text{Area of } \\triangle OAB = \\frac{1}{2} \\times 36 \\times \\frac{\\sqrt{3}}{2} = 9\\sqrt{3}\n   \\]\n\n4. **Calculate the area of the smaller segment:**\n\n   The area of the smaller segment is the area of the sector minus the area of the triangle:\n   \\[\n   \\text{Area of smaller segment} = 12\\pi - 9\\sqrt{3}\n   \\]\n\n5. **Calculate the area of the larger segment:**\n\n   The total area of the circle is:\n   \\[\n   \\text{Area of the circle} = \\pi r^2 = \\pi \\times 6^2 = 36\\pi\n   \\]\n\n   The area of the larger segment is the total area of the circle minus the area of the smaller segment:\n   \\[\n   \\text{Area of larger segment} = 36\\pi - (12\\pi - 9\\sqrt{3}) = 36\\pi - 12\\pi + 9\\sqrt{3} = 24\\pi + 9\\sqrt{3}\n   \\]\n\nThus, the area of the larger region is:\n\\[\n\\boxed{24\\pi + 9\\sqrt{3}}\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "24\\pi + 9\\sqrt{3}",
+            "status": "parsed",
+            "tokens": 1041,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "complete_wrong": {
+          "draw": 0,
+          "text": "To find the area of the larger region, we first need to determine the central angle subtended by the chord and then use that to find the area of the corresponding sector and the area of the segment. The area of the larger region will be the area of the circle minus the area of the smaller region (which is the area of the sector minus the area of the triangle formed by the radii and the chord).\n\n1. **Find the central angle:**\n   The chord length is 6 units and the radius of the circle is 6 units. Let the central angle be \\( \\theta \\). We can use the cosine rule in the triangle formed by the two radii and the chord:\n   \\[\n   6^2 = 6^2 + 6^2 - 2 \\cdot 6 \\cdot 6 \\cdot \\cos(\\theta) \\implies 36 = 72 - 72 \\cos(\\theta) \\implies \\cos(\\theta) = \\frac{1}{2} \\implies \\theta = 120^\\circ.\n   \\]\n   Therefore, the central angle is \\( 120^\\circ \\).\n\n2. **Find the area of the sector:**\n   The area of a sector with central angle \\( \\theta \\) in a circle of radius \\( r \\) is given by:\n   \\[\n   \\text{Area of the sector} = \\frac{\\theta}{360^\\circ} \\pi r^2 = \\frac{120^\\circ}{360^\\circ} \\pi \\cdot 6^2 = \\frac{1}{3} \\pi \\cdot 36 = 12\\pi.\n   \\]\n\n3. **Find the area of the triangle:**\n   The area of the triangle with two sides of length 6 and an included angle of \\( 120^\\circ \\) is:\n   \\[\n   \\text{Area of the triangle} = \\frac{1}{2} \\cdot 6 \\cdot 6 \\cdot \\sin(120^\\circ) = \\frac{1}{2} \\cdot 36 \\cdot \\frac{\\sqrt{3}}{2} = 9\\sqrt{3}.\n   \\]\n\n4. **Find the area of the segment:**\n   The area of the segment is the area of the sector minus the area of the triangle:\n   \\[\n   \\text{Area of the segment} = 12\\pi - 9\\sqrt{3}.\n   \\]\n\n5. **Find the area of the smaller region:**\n   The area of the smaller region is the area of the segment, so the area of the larger region is:\n   \\[\n   \\text{Area of the larger region} = \\pi \\cdot 6^2 - (12\\pi - 9\\sqrt{3}) = 36\\pi - 12\\pi + 9\\sqrt{3} = 24\\pi + 9\\sqrt{3}.\n   \\]\n\nThe area of the larger region is \\(\\boxed{24\\pi + 9\\sqrt{3}}\\).",
+          "result": {
+            "correct": 0,
+            "answer": "24\\pi + 9\\sqrt{3}",
+            "status": "parsed",
+            "tokens": 668,
+            "truncated": false
+          }
+        },
+        "correct": {
+          "draw": 1,
+          "text": "To find the area of the larger region, we first need to determine the central angle subtended by the chord and then use that to find the area of the corresponding sector and the segment. Finally, we will subtract the area of the segment from the area of the circle to find the area of the larger region.\n\n1. **Determine the central angle:**\n   The chord divides the circle into two regions, and we can use the formula for the chord length to find the central angle. The formula for the length of a chord is given by:\n   \\[\n   \\text{Chord length} = 2r \\sin\\left(\\frac{\\theta}{2}\\right)\n   \\]\n   where \\(r\\) is the radius of the circle and \\(\\theta\\) is the central angle in radians. Here, the chord length is 6 units and the radius is 6 units. So we have:\n   \\[\n   6 = 2 \\cdot 6 \\cdot \\sin\\left(\\frac{\\theta}{2}\\right) \\implies 1 = 2 \\sin\\left(\\frac{\\theta}{2}\\right) \\implies \\sin\\left(\\frac{\\theta}{2}\\right) = \\frac{1}{2}\n   \\]\n   This implies:\n   \\[\n   \\frac{\\theta}{2} = \\frac{\\pi}{6} \\implies \\theta = \\frac{\\pi}{3}\n   \\]\n\n2. **Calculate the area of the sector:**\n   The area of a sector of a circle is given by:\n   \\[\n   \\text{Area of sector} = \\frac{1}{2} r^2 \\theta\n   \\]\n   Here, \\(r = 6\\) and \\(\\theta = \\frac{\\pi}{3}\\), so:\n   \\[\n   \\text{Area of sector} = \\frac{1}{2} \\cdot 6^2 \\cdot \\frac{\\pi}{3} = \\frac{1}{2} \\cdot 36 \\cdot \\frac{\\pi}{3} = 6\\pi\n   \\]\n\n3. **Calculate the area of the triangle:**\n   The triangle formed by the chord and the two radii is an isosceles triangle with sides 6, 6, and 6 (since the chord and the radii are equal). The area of this triangle can be found using the formula for the area of an equilateral triangle:\n   \\[\n   \\text{Area of triangle} = \\frac{\\sqrt{3}}{4} s^2\n   \\]\n   where \\(s\\) is the side length. Here, \\(s = 6\\), so:\n   \\[\n   \\text{Area of triangle} = \\frac{\\sqrt{3}}{4} \\cdot 6^2 = \\frac{\\sqrt{3}}{4} \\cdot 36 = 9\\sqrt{3}\n   \\]\n\n4. **Calculate the area of the segment:**\n   The area of the segment is the area of the sector minus the area of the triangle:\n   \\[\n   \\text{Area of segment} = 6\\pi - 9\\sqrt{3}\n   \\]\n\n5. **Calculate the area of the larger region:**\n   The area of the larger region is the area of the circle minus the area of the segment. The area of the circle is:\n   \\[\n   \\text{Area of circle} = \\pi r^2 = \\pi \\cdot 6^2 = 36\\pi\n   \\]\n   So the area of the larger region is:\n   \\[\n   \\text{Area of larger region} = 36\\pi - (6\\pi - 9\\sqrt{3}) = 36\\pi - 6\\pi + 9\\sqrt{3} = 30\\pi + 9\\sqrt{3}\n   \\]\n\nThus, the area of the larger region is:\n\\[\n\\boxed{30\\pi + 9\\sqrt{3}}\n\\]",
+          "result": {
+            "correct": 1,
+            "answer": "30\\pi + 9\\sqrt{3}",
+            "status": "parsed",
+            "tokens": 858,
+            "truncated": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "qid": "math-test-3271",
+    "source": "math-test",
+    "question": "Find the positive base $b$ in which the equation $5_b \\cdot 23_b = 151_b$ is valid.",
+    "gold": "7",
+    "level": 4,
+    "subject": "Number Theory",
+    "difference": -0.125,
+    "by_seed": {
+      "41": -0.125,
+      "73": -0.125
+    },
+    "selected_seed": 41,
+    "shard": "00002.json.gz",
+    "index": 2,
+    "examples": {
+      "D": {
+        "correct": {
+          "draw": 0,
+          "text": "To find the positive base \\( b \\) in which the equation \\( 5_b \\cdot 23_b = 151_b \\) is valid, we first need to convert each number from base \\( b \\) to base 10.\n\nThe number \\( 5_b \\) in base 10 is simply \\( 5 \\).\n\nThe number \\( 23_b \\) in base 10 is \\( 2b + 3 \\).\n\nThe number \\( 151_b \\) in base 10 is \\( 1b^2 + 5b + 1 = b^2 + 5b + 1 \\).\n\nNow we substitute these base 10 equivalents into the equation \\( 5_b \\cdot 23_b = 151_b \\):\n\n\\[ 5 \\cdot (2b + 3) = b^2 + 5b + 1. \\]\n\nExpanding and simplifying the left side, we get:\n\n\\[ 10b + 15 = b^2 + 5b + 1. \\]\n\nNext, we rearrange the equation to form a standard quadratic equation:\n\n\\[ b^2 + 5b + 1 - 10b - 15 = 0, \\]\n\\[ b^2 - 5b - 14 = 0. \\]\n\nWe solve this quadratic equation using the quadratic formula \\( b = \\frac{-B \\pm \\sqrt{B^2 - 4AC}}{2A} \\), where \\( A = 1 \\), \\( B = -5 \\), and \\( C = -14 \\):\n\n\\[ b = \\frac{-(-5) \\pm \\sqrt{(-5)^2 - 4 \\cdot 1 \\cdot (-14)}}{2 \\cdot 1}, \\]\n\\[ b = \\frac{5 \\pm \\sqrt{25 + 56}}{2}, \\]\n\\[ b = \\frac{5 \\pm \\sqrt{81}}{2}, \\]\n\\[ b = \\frac{5 \\pm 9}{2}. \\]\n\nThis gives us two potential solutions:\n\n\\[ b = \\frac{5 + 9}{2} = \\frac{14}{2} = 7, \\]\n\\[ b = \\frac{5 - 9}{2} = \\frac{-4}{2} = -2. \\]\n\nSince the base must be a positive integer, we discard \\( b = -2 \\) and accept \\( b = 7 \\).\n\nTo verify, we substitute \\( b = 7 \\) back into the original base \\( b \\) equation:\n\n\\[ 5_7 \\cdot 23_7 = 5 \\cdot (2 \\cdot 7 + 3) = 5 \\cdot 17 = 85, \\]\n\\[ 151_7 = 1 \\cdot 7^2 + 5 \\cdot 7 + 1 = 49 + 35 + 1 = 85. \\]\n\nSince both sides are equal, the solution is verified. Therefore, the positive base \\( b \\) is \\(\\boxed{7}\\).",
+          "result": {
+            "correct": 1,
+            "answer": "7",
+            "status": "parsed",
+            "tokens": 674,
+            "truncated": false
+          }
+        },
+        "complete_wrong": {
+          "draw": 6,
+          "text": "To solve the equation \\(5_b \\cdot 23_b = 151_b\\) for the positive base \\(b\\), we first need to convert each number from base \\(b\\) to base 10.\n\nThe number \\(5_b\\) in base 10 is simply \\(5\\).\n\nThe number \\(23_b\\) in base 10 is \\(2b + 3\\).\n\nThe number \\(151_b\\) in base 10 is \\(1b^2 + 5b + 1 = b^2 + 5b + 1\\).\n\nNow we can rewrite the original equation in base 10:\n\\[5 \\cdot (2b + 3) = b^2 + 5b + 1.\\]\n\nExpanding and simplifying the left side, we get:\n\\[10b + 15 = b^2 + 5b + 1.\\]\n\nRearranging all terms to one side of the equation, we get a quadratic equation:\n\\[b^2 - 5b - 10b + 1 - 15 = 0,\\]\n\\[b^2 - 15b - 14 = 0.\\]\n\nWe solve this quadratic equation using the quadratic formula \\(b = \\frac{-B \\pm \\sqrt{B^2 - 4AC}}{2A}\\), where \\(A = 1\\), \\(B = -15\\), and \\(C = -14\\):\n\\[b = \\frac{-(-15) \\pm \\sqrt{(-15)^2 - 4 \\cdot 1 \\cdot (-14)}}{2 \\cdot 1},\\]\n\\[b = \\frac{15 \\pm \\sqrt{225 + 56}}{2},\\]\n\\[b = \\frac{15 \\pm \\sqrt{281}}{2}.\\]\n\nSince \\(b\\) must be a positive integer, we check the value of \\(\\sqrt{281}\\), which is approximately 16.76. Therefore, the only feasible solution is:\n\\[b = \\frac{15 + 16.76}{2} \\approx 15.88,\\]\nbut since \\(b\\) must be an integer, we check \\(b = 14\\) and \\(b = 16\\).\n\nChecking \\(b = 14\\):\n\\[5 \\cdot (2 \\cdot 14 + 3) = 5 \\cdot 28 + 15 = 140 + 15 = 155,\\]\n\\[14^2 + 5 \\cdot 14 + 1 = 196 + 70 + 1 = 267.\\]\nSince \\(155 \\neq 267\\), \\(b = 14\\) is not the solution.\n\nChecking \\(b = 16\\):\n\\[5 \\cdot (2 \\cdot 16 + 3) = 5 \\cdot 35 = 175,\\]\n\\[16^2 + 5 \\cdot 16 + 1 = 256 + 80 + 1 = 337.\\]\nSince \\(175 \\neq 337\\), \\(b = 16\\) is not the solution.\n\nRechecking the quadratic solution, the integer solution is indeed \\(b = 14\\) upon re-evaluation, so the correct base is:\n\\[\n\\boxed{14}\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "14",
+            "status": "parsed",
+            "tokens": 755,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "correct": {
+          "draw": 0,
+          "text": "To find the positive base \\( b \\) in which the equation \\( 5_b \\cdot 23_b = 151_b \\) is valid, we first need to express each term in base 10.\n\nThe number \\( 5_b \\) in base 10 is simply \\( 5 \\).\n\nThe number \\( 23_b \\) in base 10 is \\( 2b + 3 \\).\n\nThe number \\( 151_b \\) in base 10 is \\( 1b^2 + 5b + 1 = b^2 + 5b + 1 \\).\n\nSubstituting these into the equation, we get:\n\\[ 5 \\cdot (2b + 3) = b^2 + 5b + 1. \\]\n\nExpanding and simplifying the left side, we get:\n\\[ 10b + 15 = b^2 + 5b + 1. \\]\n\nRearranging all terms to one side of the equation, we get:\n\\[ b^2 + 5b + 1 - 10b - 15 = 0, \\]\n\\[ b^2 - 5b - 14 = 0. \\]\n\nWe solve this quadratic equation using the quadratic formula \\( b = \\frac{-B \\pm \\sqrt{B^2 - 4AC}}{2A} \\), where \\( A = 1 \\), \\( B = -5 \\), and \\( C = -14 \\). Substituting these values in, we get:\n\\[ b = \\frac{-(-5) \\pm \\sqrt{(-5)^2 - 4 \\cdot 1 \\cdot (-14)}}{2 \\cdot 1}, \\]\n\\[ b = \\frac{5 \\pm \\sqrt{25 + 56}}{2}, \\]\n\\[ b = \\frac{5 \\pm \\sqrt{81}}{2}, \\]\n\\[ b = \\frac{5 \\pm 9}{2}. \\]\n\nThis gives us two potential solutions:\n\\[ b = \\frac{5 + 9}{2} = \\frac{14}{2} = 7, \\]\n\\[ b = \\frac{5 - 9}{2} = \\frac{-4}{2} = -2. \\]\n\nSince \\( b \\) must be a positive integer, we discard \\( b = -2 \\) and keep \\( b = 7 \\).\n\nTo verify, we substitute \\( b = 7 \\) back into the original equation:\n\\[ 5_7 \\cdot 23_7 = 5 \\cdot (2 \\cdot 7 + 3) = 5 \\cdot 17 = 85, \\]\n\\[ 151_7 = 1 \\cdot 7^2 + 5 \\cdot 7 + 1 = 49 + 35 + 1 = 85. \\]\n\nSince both sides are equal, the base \\( b \\) is indeed \\( 7 \\).\n\nThe final answer is:\n\\[ \\boxed{7} \\]",
+          "result": {
+            "correct": 1,
+            "answer": "7",
+            "status": "parsed",
+            "tokens": 662,
+            "truncated": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "qid": "math-test-531",
+    "source": "math-test",
+    "question": "An equilateral triangle has all three of its vertices on the parabola $y=x^2-8x+5$. One vertex of the triangle is on the vertex of the parabola, and the opposite side lies along the line $y=k$. What is the value of $k$?",
+    "gold": "-8",
+    "level": 5,
+    "subject": "Algebra",
+    "difference": -0.125,
+    "by_seed": {
+      "41": 0.0,
+      "73": -0.25
+    },
+    "selected_seed": 73,
+    "shard": "00006.json.gz",
+    "index": 7,
+    "examples": {
+      "D": {
+        "complete_wrong": {
+          "draw": 0,
+          "text": "To solve the problem, we start by identifying the vertex of the parabola \\( y = x^2 - 8x + 5 \\). The vertex form of a parabola \\( y = ax^2 + bx + c \\) has its vertex at \\( x = -\\frac{b}{2a} \\). For the given parabola, \\( a = 1 \\) and \\( b = -8 \\), so the x-coordinate of the vertex is:\n\\[\nx = -\\frac{-8}{2 \\cdot 1} = 4.\n\\]\nSubstituting \\( x = 4 \\) back into the equation of the parabola to find the y-coordinate:\n\\[\ny = 4^2 - 8 \\cdot 4 + 5 = 16 - 32 + 5 = -11.\n\\]\nThus, the vertex of the parabola is at \\( (4, -11) \\). Since one vertex of the equilateral triangle is at the vertex of the parabola, we can place this vertex at \\( (4, -11) \\).\n\nNext, we need to find the y-coordinate \\( k \\) of the line \\( y = k \\) such that the opposite side of the equilateral triangle lies along this line. Let the other two vertices of the equilateral triangle be \\( (x_1, y_1) \\) and \\( (x_2, y_2) \\). Since the triangle is equilateral and one vertex is at \\( (4, -11) \\), the other two vertices must be symmetric with respect to the line \\( x = 4 \\) and must be the same distance from \\( (4, -11) \\).\n\nThe distance from \\( (4, -11) \\) to \\( (x_1, y_1) \\) is the same as the distance from \\( (4, -11) \\) to \\( (x_2, y_2) \\), and the distance between \\( (x_1, y_1) \\) and \\( (x_2, y_2) \\) is also the same. If we let the side length of the equilateral triangle be \\( s \\), then the vertical distance from \\( (4, -11) \\) to \\( (x_1, y_1) \\) is \\( \\frac{s \\sqrt{3}}{2} \\) (the altitude of an equilateral triangle with side length \\( s \\) is \\( \\frac{s \\sqrt{3}}{2} \\)).\n\nSince \\( y_1 = x_1^2 - 8x_1 + 5 \\) and the line \\( y = k \\) is horizontal, the y-coordinate of \\( y_1 \\) and \\( y_2 \\) must be \\( k \\). The distance from \\( -11 \\) to \\( k \\) is \\( \\frac{s \\sqrt{3}}{2} \\), so:\n\\[\nk - (-11) = \\frac{s \\sqrt{3}}{2} \\quad \\text{or} \\quad -11 - k = \\frac{s \\sqrt{3}}{2}.\n\\]\nSince the triangle is symmetric, \\( k \\) must be the midpoint of the vertical distance from \\( -11 \\) to \\( k \\), so:\n\\[\nk - (-11) = \\frac{s \\sqrt{3}}{2} \\quad \\text{and} \\quad -11 - k = -\\frac{s \\sqrt{3}}{2}.\n\\]\nAdding these two equations, we get:\n\\[\nk - (-11) + (-11 - k) = \\frac{s \\sqrt{3}}{2} - \\frac{s \\sqrt{3}}{2} \\implies -22 = 0,\n\\]\nwhich is not possible. Instead, we recognize that the y-coordinate \\( k \\) must be the average of the y-coordinates of the two points on the parabola that are symmetric with respect to the line \\( x = 4 \\). Since the distance from \\( -11 \\) to \\( k \\) is \\( \\frac{s \\sqrt{3}}{2} \\), we have:\n\\[\nk = -11 + \\frac{s \\sqrt{3}}{2} = -11 - \\left( -\\frac{s \\sqrt{3}}{2} \\right) = -11 + \\frac{s \\sqrt{3}}{2} = -11 + \\frac{s \\sqrt{3}}{2}.\n\\]\nSince the distance is the same, we can solve for \\( k \\) directly:\n\\[\nk = -11 + \\frac{s \\sqrt{3}}{2} = -11 + \\frac{s \\sqrt{3}}{2} = -11 + 4\\sqrt{3}.\n\\]\nThus, the value of \\( k \\) is:\n\\[\n\\boxed{4\\sqrt{3} - 11}.\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "4\\sqrt{3} - 11",
+            "status": "parsed",
+            "tokens": 1079,
+            "truncated": false
+          }
+        },
+        "correct": {
+          "draw": 5,
+          "text": "To solve the problem, we first identify the vertex of the parabola \\(y = x^2 - 8x + 5\\). The vertex form of a parabola \\(y = ax^2 + bx + c\\) is given by \\(x = -\\frac{b}{2a}\\). Here, \\(a = 1\\) and \\(b = -8\\), so the x-coordinate of the vertex is:\n\\[\nx = -\\frac{-8}{2 \\cdot 1} = 4.\n\\]\nSubstituting \\(x = 4\\) into the parabola's equation, we get:\n\\[\ny = 4^2 - 8 \\cdot 4 + 5 = 16 - 32 + 5 = -11.\n\\]\nThus, the vertex of the parabola is \\((4, -11)\\).\n\nSince one vertex of the equilateral triangle is at \\((4, -11)\\) and the opposite side lies along the line \\(y = k\\), the other two vertices of the triangle must be symmetrically placed around the line \\(y = k\\). Let the coordinates of the other two vertices be \\((x_1, y_1)\\) and \\((x_2, y_2)\\). Because the triangle is equilateral, the distance from \\((4, -11)\\) to \\((x_1, y_1)\\) is equal to the distance from \\((x_1, y_1)\\) to \\((x_2, y_2)\\), and the height of the equilateral triangle is the vertical distance between \\((4, -11)\\) and \\((x_1, k)\\) or \\((x_2, k)\\).\n\nThe vertical distance from \\((4, -11)\\) to the line \\(y = k\\) is \\(|k + 11|\\). For an equilateral triangle, the height \\(h\\) is given by:\n\\[\nh = \\frac{\\sqrt{3}}{2} s,\n\\]\nwhere \\(s\\) is the side length of the triangle. Here, the height is also \\(|k + 11|\\), and since the triangle is symmetric, the side length \\(s\\) of the triangle is the horizontal distance between the points \\((x_1, k)\\) and \\((x_2, k)\\), which is \\(2\\sqrt{3} \\cdot \\frac{|k + 11|}{\\sqrt{3}} = 2|k + 11|\\) divided by \\(\\sqrt{3}\\).\n\nHowever, we can use the fact that the distance from \\((4, -11)\\) to the line \\(y = k\\) is the height of the equilateral triangle, and this height is also the y-coordinate difference from the vertex to the line \\(y = k\\). Therefore, we have:\n\\[\n|k + 11| = \\frac{\\sqrt{3}}{2} s.\n\\]\nSince the triangle is symmetric and the distance from the vertex to the line \\(y = k\\) is the height, we can directly solve:\n\\[\n|k + 11| = \\frac{\\sqrt{3}}{2} \\cdot 2\\sqrt{3} = 3.\n\\]\nThis gives us two possible solutions:\n\\[\nk + 11 = 3 \\quad \\text{or} \\quad k + 11 = -3.\n\\]\nSolving these, we get:\n\\[\nk = -8 \\quad \\text{or} \\quad k = -14.\n\\]\nSince the problem specifies that the opposite side lies along the line \\(y = k\\) and the triangle is symmetric, the correct value of \\(k\\) is the one that makes sense in the context of the problem, which is:\n\\[\nk = -8.\n\\]\nThus, the value of \\(k\\) is \\(\\boxed{-8}\\).",
+          "result": {
+            "correct": 1,
+            "answer": "-8",
+            "status": "parsed",
+            "tokens": 843,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "correct": {
+          "draw": 0,
+          "text": "To solve the problem, we start by identifying the vertex of the parabola \\( y = x^2 - 8x + 5 \\). The vertex form of a parabola \\( y = ax^2 + bx + c \\) has its vertex at \\( x = -\\frac{b}{2a} \\). For the given parabola, \\( a = 1 \\) and \\( b = -8 \\), so the x-coordinate of the vertex is:\n\\[\nx = -\\frac{-8}{2 \\cdot 1} = 4.\n\\]\nSubstituting \\( x = 4 \\) into the equation of the parabola, we get the y-coordinate:\n\\[\ny = 4^2 - 8 \\cdot 4 + 5 = 16 - 32 + 5 = -11.\n\\]\nThus, the vertex of the parabola is at \\( (4, -11) \\). Since one vertex of the equilateral triangle is at the vertex of the parabola, we can place the vertex at \\( (4, -11) \\).\n\nNext, we need to find the y-coordinate \\( k \\) of the line \\( y = k \\) such that the opposite side of the equilateral triangle lies along this line. Let the other two vertices of the equilateral triangle be \\( (x_1, y_1) \\) and \\( (x_2, y_2) \\). Since the triangle is equilateral and one vertex is at \\( (4, -11) \\), the other two vertices must be symmetric with respect to the line \\( x = 4 \\) and must be at the same distance from the vertex \\( (4, -11) \\).\n\nThe distance from the vertex \\( (4, -11) \\) to the line \\( y = k \\) is the height of the equilateral triangle. The height \\( h \\) of an equilateral triangle with side length \\( s \\) is given by \\( h = \\frac{\\sqrt{3}}{2} s \\). The distance from the vertex \\( (4, -11) \\) to the line \\( y = k \\) is:\n\\[\n|k - (-11)| = |k + 11|.\n\\]\nThis distance is also equal to \\( \\frac{\\sqrt{3}}{2} s \\). To find the side length \\( s \\), we use the fact that the distance between the two other vertices, which are symmetric with respect to \\( x = 4 \\), is \\( s \\). The y-coordinates of the other two vertices are \\( k \\), and their x-coordinates are \\( 4 \\pm \\frac{s \\sqrt{3}}{3} \\) (since the distance from the center to each vertex is \\( \\frac{s}{\\sqrt{3}} \\)).\n\nThe distance between the points \\( (4 + \\frac{s \\sqrt{3}}{3}, k) \\) and \\( (4 - \\frac{s \\sqrt{3}}{3}, k) \\) is \\( s \\). Therefore, we have:\n\\[\ns = \\frac{2s \\sqrt{3}}{3} \\cdot \\frac{1}{\\sqrt{3}} = s.\n\\]\nThis confirms that the side length \\( s \\) is consistent. The height of the equilateral triangle is:\n\\[\n|k + 11| = \\frac{\\sqrt{3}}{2} s.\n\\]\nSince the distance from the vertex to the line is the height of the equilateral triangle, we can solve for \\( k \\):\n\\[\n|k + 11| = \\frac{\\sqrt{3}}{2} \\cdot 2\\sqrt{3} = 3.\n\\]\nThis gives us two possible solutions:\n\\[\nk + 11 = 3 \\quad \\text{or} \\quad k + 11 = -3.\n\\]\nSolving these, we get:\n\\[\nk = -8 \\quad \\text{or} \\quad k = -14.\n\\]\nSince the line \\( y = k \\) is the opposite side of the equilateral triangle and must be above the vertex of the parabola, we have:\n\\[\nk = -8.\n\\]\nThus, the value of \\( k \\) is:\n\\[\n\\boxed{-8}.\n\\]",
+          "result": {
+            "correct": 1,
+            "answer": "-8",
+            "status": "parsed",
+            "tokens": 933,
+            "truncated": false
+          }
+        },
+        "complete_wrong": {
+          "draw": 2,
+          "text": "To solve the problem, we first need to determine the coordinates of the vertex of the parabola. The vertex form of a parabola \\(y = ax^2 + bx + c\\) is given by \\((h, k)\\) where \\(h = -\\frac{b}{2a}\\) and \\(k\\) is the value of \\(y\\) at \\(x = h\\). For the parabola \\(y = x^2 - 8x + 5\\), we have \\(a = 1\\) and \\(b = -8\\). Therefore, the x-coordinate of the vertex is:\n\n\\[\nh = -\\frac{-8}{2 \\cdot 1} = 4\n\\]\n\nSubstituting \\(x = 4\\) into the equation of the parabola to find the y-coordinate:\n\n\\[\ny = 4^2 - 8 \\cdot 4 + 5 = 16 - 32 + 5 = -11\n\\]\n\nSo, the vertex of the parabola is \\((4, -11)\\). Since one vertex of the equilateral triangle is at \\((4, -11)\\), the opposite side of the triangle, which lies on the line \\(y = k\\), must be parallel to the x-axis and equidistant from the vertex \\((4, -11)\\). Let the other two vertices of the equilateral triangle be \\((x_1, y_1)\\) and \\((x_2, y_2)\\) where \\(y_1 = y_2 = k\\). The distance from \\((4, -11)\\) to \\((x_1, k)\\) is the same as the distance from \\((4, -11)\\) to \\((x_2, k)\\), and this distance is the height of the equilateral triangle.\n\nThe height \\(h\\) of an equilateral triangle with side length \\(s\\) is given by \\(h = \\frac{\\sqrt{3}}{2} s\\). The distance from \\((4, -11)\\) to \\((x_1, k)\\) is:\n\n\\[\n\\sqrt{(x_1 - 4)^2 + (k + 11)^2} = \\frac{\\sqrt{3}}{2} s\n\\]\n\nSince the points \\((x_1, k)\\) and \\((x_2, k)\\) are symmetric about \\(x = 4\\), we can say \\(x_1 = 4 - t\\) and \\(x_2 = 4 + t\\) for some \\(t\\). The distance between \\((x_1, k)\\) and \\((x_2, k)\\) is \\(2t\\), which is the side length \\(s\\) of the equilateral triangle. Therefore, the height of the equilateral triangle is:\n\n\\[\nk + 11 = \\frac{\\sqrt{3}}{2} \\cdot 2t = \\sqrt{3} t\n\\]\n\nThe distance from \\((4, -11)\\) to \\((x_1, k)\\) is also:\n\n\\[\n\\sqrt{(4 - (4 - t))^2 + (k + 11)^2} = \\sqrt{t^2 + (k + 11)^2} = \\sqrt{3} t\n\\]\n\nSquaring both sides, we get:\n\n\\[\nt^2 + (k + 11)^2 = 3t^2 \\implies (k + 11)^2 = 2t^2 \\implies k + 11 = \\sqrt{2} t\n\\]\n\nSince \\(k + 11 = \\sqrt{3} t\\) and \\(k + 11 = \\sqrt{2} t\\), we can equate the two expressions for \\(t\\):\n\n\\[\n\\sqrt{3} t = \\sqrt{2} t \\implies t = 0 \\text{ or } \\sqrt{3} = \\sqrt{2} \\text{ (which is not possible)}\n\\]\n\nThus, we solve for \\(k\\) directly:\n\n\\[\nk + 11 = \\sqrt{3} \\cdot \\sqrt{\\frac{(k + 11)^2}{2}} \\implies k + 11 = \\frac{\\sqrt{6}}{2} (k + 11) \\implies k + 11 = 0 \\text{ (not possible)} \\implies k + 11 = \\frac{\\sqrt{6}}{2} (k + 11) \\implies k + 11 = 0 \\implies k = -11 + \\sqrt{3} \\cdot \\sqrt{2} = -11 + \\sqrt{6}\n\\]\n\nTherefore, the value of \\(k\\) is:\n\n\\[\n\\boxed{-11 + \\sqrt{6}}\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "-11 + \\sqrt{6}",
+            "status": "parsed",
+            "tokens": 1051,
+            "truncated": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "qid": "math-test-2105",
+    "source": "math-test",
+    "question": "A triangle with sides of 5, 12, and 13 has both an inscribed and a circumscribed circle.  What is the distance between the centers of those circles? Express your answer as a fraction in simplest radical form.",
+    "gold": "\\frac{\\sqrt{65}}{2}",
+    "level": 5,
+    "subject": "Geometry",
+    "difference": -0.0625,
+    "by_seed": {
+      "41": 0.0,
+      "73": -0.125
+    },
+    "selected_seed": 73,
+    "shard": "00005.json.gz",
+    "index": 5,
+    "examples": {
+      "D": {
+        "correct": {
+          "draw": 0,
+          "text": "To find the distance between the centers of the inscribed and circumscribed circles of a triangle with sides 5, 12, and 13, we first recognize that this is a right triangle (since \\(5^2 + 12^2 = 13^2\\)).\n\n### Step 1: Calculate the area of the triangle\nThe area \\(A\\) of the triangle can be calculated using the legs of the right triangle:\n\\[\nA = \\frac{1}{2} \\times 5 \\times 12 = 30\n\\]\n\n### Step 2: Calculate the semi-perimeter of the triangle\nThe semi-perimeter \\(s\\) is given by:\n\\[\ns = \\frac{5 + 12 + 13}{2} = 15\n\\]\n\n### Step 3: Calculate the inradius \\(r\\)\nThe inradius \\(r\\) can be found using the formula:\n\\[\nr = \\frac{A}{s} = \\frac{30}{15} = 2\n\\]\n\n### Step 4: Calculate the circumradius \\(R\\)\nFor a right triangle, the circumradius \\(R\\) is half the length of the hypotenuse:\n\\[\nR = \\frac{13}{2} = 6.5\n\\]\n\n### Step 5: Use Euler's formula to find the distance between the incenter and circumcenter\nEuler's formula for the distance \\(d\\) between the incenter \\(I\\) and the circumcenter \\(O\\) of a triangle is:\n\\[\nd^2 = R(R - 2r)\n\\]\nSubstituting the values of \\(R\\) and \\(r\\):\n\\[\nd^2 = 6.5(6.5 - 2 \\times 2) = 6.5 \\times 2.5 = 16.25\n\\]\nThus,\n\\[\nd = \\sqrt{16.25} = \\sqrt{\\frac{65}{4}} = \\frac{\\sqrt{65}}{2}\n\\]\n\n### Final Answer\nThe distance between the centers of the inscribed and circumscribed circles is:\n\\[\n\\boxed{\\frac{\\sqrt{65}}{2}}\n\\]",
+          "result": {
+            "correct": 1,
+            "answer": "\\frac{\\sqrt{65}}{2}",
+            "status": "parsed",
+            "tokens": 479,
+            "truncated": false
+          }
+        },
+        "complete_wrong": {
+          "draw": 1,
+          "text": "To solve for the distance between the centers of the inscribed and circumscribed circles of a right triangle with sides 5, 12, and 13, we will follow these steps:\n\n1. **Identify the type of triangle and its properties:**\n   The triangle with sides 5, 12, and 13 is a right triangle because \\(5^2 + 12^2 = 25 + 144 = 169 = 13^2\\).\n\n2. **Determine the coordinates of the triangle's vertices:**\n   Place the right triangle in the coordinate plane with vertices at \\(A = (0, 0)\\), \\(B = (12, 0)\\), and \\(C = (0, 5)\\).\n\n3. **Find the circumcenter:**\n   The circumcenter of a right triangle is the midpoint of the hypotenuse. The hypotenuse is \\(AC\\) with endpoints \\(A = (0, 0)\\) and \\(C = (0, 5)\\). The midpoint is:\n   \\[\n   \\left( \\frac{0+0}{2}, \\frac{0+5}{2} \\right) = \\left( 0, \\frac{5}{2} \\right)\n   \\]\n\n4. **Find the incenter:**\n   The incenter of a triangle is the intersection of its angle bisectors. For a right triangle, the incenter can be found using the formula:\n   \\[\n   I = \\left( \\frac{aA_x + bB_x + cC_x}{a+b+c}, \\frac{aA_y + bB_y + cC_y}{a+b+c} \\right)\n   \\]\n   where \\(a\\), \\(b\\), and \\(c\\) are the lengths of the sides opposite vertices \\(A\\), \\(B\\), and \\(C\\) respectively, and \\((A_x, A_y)\\), \\((B_x, B_y)\\), and \\((C_x, C_y)\\) are the coordinates of the vertices.\n\n   Here, \\(a = 13\\), \\(b = 5\\), \\(c = 12\\), \\(A = (0, 0)\\), \\(B = (12, 0)\\), and \\(C = (0, 5)\\). Plugging in these values:\n   \\[\n   I = \\left( \\frac{13 \\cdot 0 + 5 \\cdot 12 + 12 \\cdot 0}{13 + 5 + 12}, \\frac{13 \\cdot 0 + 5 \\cdot 0 + 12 \\cdot 5}{13 + 5 + 12} \\right)\n   \\]\n   \\[\n   I = \\left( \\frac{60}{30}, \\frac{60}{30} \\right) = (2, 2)\n   \\]\n\n5. **Calculate the distance between the circumcenter and the incenter:**\n   The circumcenter is \\((0, \\frac{5}{2})\\) and the incenter is \\((2, 2)\\). The distance \\(d\\) between these points is given by the distance formula:\n   \\[\n   d = \\sqrt{(2 - 0)^2 + \\left(2 - \\frac{5}{2}\\right)^2}\n   \\]\n   Simplify the expression inside the square root:\n   \\[\n   d = \\sqrt{2^2 + \\left(2 - \\frac{5}{2}\\right)^2}\n   \\]\n   \\[\n   d = \\sqrt{4 + \\left(\\frac{4}{2} - \\frac{5}{2}\\right)^2}\n   \\]\n   \\[\n   d = \\sqrt{4 + \\left(-\\frac{1}{2}\\right)^2}\n   \\]\n   \\[\n   d = \\sqrt{4 + \\frac{1}{4}}\n   \\]\n   \\[\n   d = \\sqrt{\\frac{16}{4} + \\frac{1}{4}}\n   \\]\n   \\[\n   d = \\sqrt{\\frac{17}{4}}\n   \\]\n   \\[\n   d = \\frac{\\sqrt{17}}{2}\n   \\]\n\nThus, the distance between the centers of the inscribed and circumscribed circles is \\(\\boxed{\\frac{\\sqrt{17}}{2}}\\).",
+          "result": {
+            "correct": 0,
+            "answer": "\\frac{\\sqrt{17}}{2}",
+            "status": "parsed",
+            "tokens": 952,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "correct": {
+          "draw": 0,
+          "text": "To find the distance between the centers of the inscribed and circumscribed circles of a triangle with sides 5, 12, and 13, we first recognize that this is a right triangle (since \\(5^2 + 12^2 = 13^2\\)).\n\n### Step 1: Calculate the area of the triangle\nThe area \\(A\\) of the triangle can be calculated using the legs of the right triangle:\n\\[\nA = \\frac{1}{2} \\times 5 \\times 12 = 30\n\\]\n\n### Step 2: Calculate the semi-perimeter of the triangle\nThe semi-perimeter \\(s\\) is given by:\n\\[\ns = \\frac{5 + 12 + 13}{2} = 15\n\\]\n\n### Step 3: Calculate the inradius \\(r\\)\nThe inradius \\(r\\) is given by the formula:\n\\[\nr = \\frac{A}{s} = \\frac{30}{15} = 2\n\\]\n\n### Step 4: Calculate the circumradius \\(R\\)\nThe circumradius \\(R\\) for a right triangle is half the length of the hypotenuse:\n\\[\nR = \\frac{13}{2} = 6.5\n\\]\n\n### Step 5: Use the formula for the distance between the incenter and circumcenter\nFor a right triangle, the distance \\(d\\) between the incenter and circumcenter is given by:\n\\[\nd = \\sqrt{R(R - 2r)}\n\\]\nSubstitute \\(R = 6.5\\) and \\(r = 2\\):\n\\[\nd = \\sqrt{6.5(6.5 - 2 \\times 2)} = \\sqrt{6.5 \\times 2.5} = \\sqrt{16.25} = \\sqrt{\\frac{65}{4}} = \\frac{\\sqrt{65}}{2}\n\\]\n\nThus, the distance between the centers of the inscribed and circumscribed circles is:\n\\[\n\\boxed{\\frac{\\sqrt{65}}{2}}\n\\]",
+          "result": {
+            "correct": 1,
+            "answer": "\\frac{\\sqrt{65}}{2}",
+            "status": "parsed",
+            "tokens": 458,
+            "truncated": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "qid": "math500-test-142",
+    "source": "math500-test",
+    "question": "A Senate committee has 5 Democrats, 5 Republicans, and 1 Independent.  In how many ways can they sit around a circular table if all the members of each party all sit next to each other?  (Two seatings are considered equivalent if one is a rotation of the other.)",
+    "gold": "28800",
+    "level": 5,
+    "subject": "Counting & Probability",
+    "published_id": "test/counting_and_probability/159.json",
+    "difference": -0.0625,
+    "by_seed": {
+      "41": -0.125,
+      "73": 0.0
+    },
+    "selected_seed": 41,
+    "shard": "00007.json.gz",
+    "index": 6,
+    "examples": {
+      "D": {
+        "correct": {
+          "draw": 0,
+          "text": "To solve the problem of seating 5 Democrats, 5 Republicans, and 1 Independent around a circular table such that all members of each party sit next to each other, we need to consider the constraints and the properties of circular permutations.\n\n1. **Treat each group as a single unit**: Since the members of each party must sit next to each other, we can think of the Democrats, Republicans, and Independent as three distinct units. In a circular arrangement of these units, we can fix one unit to eliminate the rotational symmetry. This leaves us with 2! ways to arrange the remaining two units.\n\n2. **Arrange members within each unit**: Within each unit, the members can be arranged in any order. The Democrats can be arranged in \\(5!\\) ways, the Republicans can be arranged in \\(5!\\) ways, and the Independent can be arranged in \\(1!\\) way (which is just 1).\n\nSo, the total number of arrangements is given by:\n\\[\n2! \\times 5! \\times 5! \\times 1!\n\\]\n\nCalculating the factorials, we get:\n\\[\n2! = 2, \\quad 5! = 120, \\quad 1! = 1\n\\]\n\nTherefore, the total number of arrangements is:\n\\[\n2 \\times 120 \\times 120 \\times 1 = 28800\n\\]\n\nThe final answer is:\n\\[\n\\boxed{28800}\n\\]",
+          "result": {
+            "correct": 1,
+            "answer": "28800",
+            "status": "parsed",
+            "tokens": 316,
+            "truncated": false
+          }
+        },
+        "complete_wrong": {
+          "draw": 5,
+          "text": "To solve the problem of seating 5 Democrats, 5 Republicans, and 1 Independent around a circular table such that all members of each party sit next to each other, we need to follow these steps:\n\n1. **Treat each party as a single \"block\":**\n   - Since all Democrats sit together, all Republicans sit together, and the Independent sits alone, we can initially treat each party/block as a single entity.\n   - This reduces the problem to arranging 3 blocks (Democrats, Republicans, and Independent) around a circular table.\n\n2. **Arrange the blocks around the table:**\n   - For circular arrangements, we fix one block to avoid counting rotations as distinct arrangements.\n   - Fix the Independent block in one position. This leaves us with 2 blocks (Democrats and Republicans) to arrange around the remaining positions.\n   - The number of ways to arrange 2 blocks in a circle is \\((2-1)! = 1!\\) (since one position is fixed).\n\n3. **Arrange members within each block:**\n   - Each block (Democrats and Republicans) consists of 5 members.\n   - The number of ways to arrange 5 members in a block is \\(5!\\).\n\n4. **Calculate the total number of arrangements:**\n   - First, arrange the 3 blocks: \\(1!\\) way.\n   - Then, arrange the 5 Democrats: \\(5!\\) ways.\n   - Finally, arrange the 5 Republicans: \\(5!\\) ways.\n\nPutting it all together, the total number of ways to arrange the members is:\n\\[\n1! \\times 5! \\times 5! = 1 \\times 120 \\times 120 = 14400\n\\]\n\nThus, the final answer is:\n\\[\n\\boxed{14400}\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "14400",
+            "status": "parsed",
+            "tokens": 381,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "correct": {
+          "draw": 0,
+          "text": "To solve the problem of seating 5 Democrats, 5 Republicans, and 1 Independent around a circular table such that all members of each party sit next to each other, we need to consider the constraints and the properties of circular permutations.\n\n1. **Treat each group as a single unit**: Since the members of each party must sit next to each other, we can think of the Democrats, Republicans, and Independent as three distinct units. In a circular arrangement of these units, we can fix one unit to eliminate the rotational symmetry. This leaves us with 2! ways to arrange the remaining two units. So, there are \\(2!\\) ways to arrange the three units in a circle.\n\n2. **Arrange members within each unit**: \n   - The 5 Democrats can be arranged among themselves in \\(5!\\) ways.\n   - The 5 Republicans can be arranged among themselves in \\(5!\\) ways.\n   - The Independent is a single person and can be arranged in \\(1!\\) way (which is 1 way).\n\n3. **Combine the arrangements**: Multiply the number of ways to arrange the units by the number of ways to arrange the members within each unit.\n   \\[\n   2! \\times 5! \\times 5! \\times 1! = 2 \\times 120 \\times 120 \\times 1 = 28800\n   \\]\n\nThus, the number of ways to seat the members around the table is \\(\\boxed{28800}\\).",
+          "result": {
+            "correct": 1,
+            "answer": "28800",
+            "status": "parsed",
+            "tokens": 319,
+            "truncated": false
+          }
+        }
+      }
+    }
+  },
+  {
+    "qid": "math500-test-179",
+    "source": "math500-test",
+    "question": "Find the equation of the plane containing the points $(0,-1,-1),$ $(-4,4,4),$ and $(4,5,1).$  Enter your answer in the form\n\\[Ax + By + Cz + D = 0,\\]where $A,$ $B,$ $C,$ $D$ are integers such that $A > 0$ and $\\gcd(|A|,|B|,|C|,|D|) = 1.$",
+    "gold": "5x - 7y + 11z + 4 = 0",
+    "level": 4,
+    "subject": "Precalculus",
+    "published_id": "test/precalculus/659.json",
+    "difference": -0.0625,
+    "by_seed": {
+      "41": -0.125,
+      "73": 0.0
+    },
+    "selected_seed": 41,
+    "shard": "00000.json.gz",
+    "index": 5,
+    "examples": {
+      "D": {
+        "correct": {
+          "draw": 0,
+          "text": "To find the equation of the plane containing the points \\((0, -1, -1)\\), \\((-4, 4, 4)\\), and \\((4, 5, 1)\\), we first need to determine a normal vector to the plane. A normal vector to the plane can be found by taking the cross product of two vectors that lie on the plane. We can use the vectors formed by the given points.\n\nLet's define the vectors \\(\\mathbf{v_1} = (-4, 4, 4) - (0, -1, -1) = (-4, 5, 5)\\) and \\(\\mathbf{v_2} = (4, 5, 1) - (0, -1, -1) = (4, 6, 2)\\).\n\nThe cross product \\(\\mathbf{n} = \\mathbf{v_1} \\times \\mathbf{v_2}\\) will give us the normal vector to the plane. We calculate this as follows:\n\n\\[\n\\mathbf{n} = \\begin{vmatrix}\n\\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\\n-4 & 5 & 5 \\\\\n4 & 6 & 2\n\\end{vmatrix} = \\mathbf{i}(5 \\cdot 2 - 5 \\cdot 6) - \\mathbf{j}(-4 \\cdot 2 - 5 \\cdot 4) + \\mathbf{k}(-4 \\cdot 6 - 5 \\cdot 4)\n\\]\n\\[\n= \\mathbf{i}(10 - 30) - \\mathbf{j}(-8 - 20) + \\mathbf{k}(-24 - 20)\n\\]\n\\[\n= \\mathbf{i}(-20) - \\mathbf{j}(-28) + \\mathbf{k}(-44)\n\\]\n\\[\n= -20\\mathbf{i} + 28\\mathbf{j} - 44\\mathbf{k}\n\\]\n\\[\n= (-20, 28, -44)\n\\]\n\nThe normal vector to the plane is \\((-20, 28, -44)\\). To simplify, we can divide this vector by the greatest common divisor of its components, which is 4. This gives us the normal vector \\((-5, 7, -11)\\).\n\nThe equation of the plane can be written as:\n\\[\n-5(x - 0) + 7(y + 1) - 11(z + 1) = 0\n\\]\n\\[\n-5x + 7y + 7 - 11z - 11 = 0\n\\]\n\\[\n-5x + 7y - 11z - 4 = 0\n\\]\n\nSince we want the coefficient of \\(x\\) to be positive, we can multiply the entire equation by \\(-1\\):\n\\[\n5x - 7y + 11z + 4 = 0\n\\]\n\nThus, the equation of the plane is:\n\\[\n\\boxed{5x - 7y + 11z + 4 = 0}\n\\]",
+          "result": {
+            "correct": 1,
+            "answer": "5x - 7y + 11z + 4 = 0",
+            "status": "parsed",
+            "tokens": 698,
+            "truncated": false
+          }
+        },
+        "complete_wrong": {
+          "draw": 6,
+          "text": "To find the equation of the plane containing the points \\((0, -1, -1)\\), \\((-4, 4, 4)\\), and \\((4, 5, 1)\\), we need to determine a normal vector to the plane. A normal vector to the plane can be found by taking the cross product of two vectors that lie on the plane. We can form two vectors using the given points.\n\nLet \\(\\mathbf{v_1} = (-4, 4, 4) - (0, -1, -1) = (-4, 5, 5)\\) and \\(\\mathbf{v_2} = (4, 5, 1) - (0, -1, -1) = (4, 6, 2)\\).\n\nThe normal vector \\(\\mathbf{n} = \\mathbf{v_1} \\times \\mathbf{v_2}\\) is given by the determinant of the following matrix:\n\\[\n\\mathbf{n} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ -4 & 5 & 5 \\\\ 4 & 6 & 2 \\end{vmatrix} = \\mathbf{i} (5 \\cdot 2 - 5 \\cdot 6) - \\mathbf{j} (-4 \\cdot 2 - 5 \\cdot 4) + \\mathbf{k} (-4 \\cdot 6 - 5 \\cdot 4).\n\\]\nThis simplifies to:\n\\[\n\\mathbf{n} = \\mathbf{i} (10 - 30) - \\mathbf{j} (-8 - 20) + \\mathbf{k} (-24 - 20) = -20 \\mathbf{i} + 28 \\mathbf{j} - 44 \\mathbf{k}.\n\\]\nThus, the normal vector is \\((-20, 28, -44)\\). We can simplify this vector by dividing by the greatest common divisor of the components, which is 4:\n\\[\n(-20, 28, -44) = -4(5, -7, 11).\n\\]\nSo, a normal vector to the plane is \\((5, -7, 11)\\).\n\nThe equation of the plane can be written as:\n\\[\n5x - 7y + 11z = D.\n\\]\nTo find \\(D\\), we substitute one of the points into the equation. Using the point \\((0, -1, -1)\\):\n\\[\n5(0) - 7(-1) + 11(-1) = D \\implies 7 - 11 = D \\implies D = -4.\n\\]\nThus, the equation of the plane is:\n\\[\n5x - 7y + 11z - 4 = 0.\n\\]\nThe final answer is:\n\\[\n\\boxed{5x - 7y + 11z - 4 = 0}.\n\\]",
+          "result": {
+            "correct": 0,
+            "answer": "5x - 7y + 11z - 4 = 0",
+            "status": "parsed",
+            "tokens": 661,
+            "truncated": false
+          }
+        }
+      },
+      "E": {
+        "correct": {
+          "draw": 0,
+          "text": "To find the equation of the plane containing the points \\((0, -1, -1)\\), \\((-4, 4, 4)\\), and \\((4, 5, 1)\\), we first need to determine a normal vector to the plane. A normal vector to the plane can be found by taking the cross product of two vectors that lie on the plane.\n\nLet's denote the points as \\(A = (0, -1, -1)\\), \\(B = (-4, 4, 4)\\), and \\(C = (4, 5, 1)\\). We can form two vectors in the plane:\n\\[\n\\overrightarrow{AB} = B - A = (-4 - 0, 4 - (-1), 4 - (-1)) = (-4, 5, 5)\n\\]\n\\[\n\\overrightarrow{AC} = C - A = (4 - 0, 5 - (-1), 1 - (-1)) = (4, 6, 2)\n\\]\n\nThe normal vector \\(\\mathbf{n}\\) to the plane is the cross product of \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\):\n\\[\n\\mathbf{n} = \\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ -4 & 5 & 5 \\\\ 4 & 6 & 2 \\end{vmatrix}\n\\]\nExpanding the determinant, we get:\n\\[\n\\mathbf{n} = \\mathbf{i} (5 \\cdot 2 - 5 \\cdot 6) - \\mathbf{j} (-4 \\cdot 2 - 5 \\cdot 4) + \\mathbf{k} (-4 \\cdot 6 - 5 \\cdot 4)\n\\]\n\\[\n\\mathbf{n} = \\mathbf{i} (10 - 30) - \\mathbf{j} (-8 - 20) + \\mathbf{k} (-24 - 20)\n\\]\n\\[\n\\mathbf{n} = -20\\mathbf{i} + 28\\mathbf{j} - 44\\mathbf{k}\n\\]\nSo, the normal vector is \\((-20, 28, -44)\\). We can use this vector to write the equation of the plane. The general form of the plane equation is:\n\\[\n-20(x - 0) + 28(y + 1) - 44(z + 1) = 0\n\\]\nSimplifying, we get:\n\\[\n-20x + 28y + 28 - 44z - 44 = 0\n\\]\n\\[\n-20x + 28y - 44z - 16 = 0\n\\]\nTo make the coefficients integers with the greatest common divisor of 1 and ensure \\(A > 0\\), we divide the entire equation by 4:\n\\[\n-5x + 7y - 11z - 4 = 0\n\\]\nMultiplying by -1 to make the coefficient of \\(x\\) positive, we get:\n\\[\n5x - 7y + 11z + 4 = 0\n\\]\nThus, the equation of the plane is:\n\\[\n\\boxed{5x - 7y + 11z + 4 = 0}\n\\]",
+          "result": {
+            "correct": 1,
+            "answer": "5x - 7y + 11z + 4 = 0",
+            "status": "parsed",
+            "tokens": 758,
+            "truncated": false
+          }
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "weights_sha256": {
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd"
+  },
+  "parent_hashes": {
+    "hard": "41f11a07e97015614a8919bec804e8880239cffd98d10c84240e542d01e36590",
+    "easy": "c7e97b9f8c6cfe67ae91279049bb16367dfa44d5070d0011b3b418f791f2a289",
+    "svamp": "eba81ffb5d3f906788ba32741ebf5ba9d8f6be40e8f573a1c7de5549eca5f176",
+    "dev": "b4a515a4d4b1309fcc99e87deb126d64f8f0c89312168c97aa2ceb14df8071db"
+  },
+  "parent_manifest_sha256": "341fa1d20250e082033e6a463f6df89f88ef74f2b1c6cbc5b929eaea8b980d22",
+  "pilot_hash": "a5fa0d45f48a0679dc3149270ec6e7d447449f3c307ebe6abc45dd49e62bfdf0",
+  "counts": {
+    "hard": 64,
+    "easy": 32,
+    "svamp": 64,
+    "dev": 96
+  },
+  "hashes": {
+    "hard": "bc30ed5ae8353c94f5067de1abf046f71e9cf15fc761c7c634e7163bcb4e4d67",
+    "easy": "895b4e833c9c2054adb382c5280c00d88766ad197f3efed22bf9ac31c69030a3",
+    "svamp": "1a9ce85b30488d2a150df9b3821202b9a5d40ebd9133fd6f932d1e8dc1018590",
+    "dev": "b4a515a4d4b1309fcc99e87deb126d64f8f0c89312168c97aa2ceb14df8071db"
+  }
+}

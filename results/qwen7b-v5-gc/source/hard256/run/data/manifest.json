@@ -1,0 +1,22 @@
+{
+  "hashes": {
+    "hard": "a62edfe0e1cf412e112f5868e9e2056a80d43e63f33edea78951793100e8025e"
+  },
+  "parent_hash": "41f11a07e97015614a8919bec804e8880239cffd98d10c84240e542d01e36590",
+  "prior_hash": "bc30ed5ae8353c94f5067de1abf046f71e9cf15fc761c7c634e7163bcb4e4d67",
+  "draws": 8,
+  "counts": {
+    "hard": 256
+  },
+  "primary": "new 256",
+  "secondary": "aggregate of original 64 and new 256",
+  "train_seeds": [
+    41,
+    73
+  ],
+  "hard_cap": 2048,
+  "bootstrap_strata": [
+    "source",
+    "level"
+  ]
+}

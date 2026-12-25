@@ -1,0 +1,211 @@
+{
+  "questions": 16,
+  "generated_responses": 512,
+  "decode_seed": 45128,
+  "cap": 2048,
+  "seeds": {
+    "41": {
+      "fixed": {
+        "1": {
+          "pass_at_k": 0.59375,
+          "sampled_tokens": 726.453125
+        },
+        "2": {
+          "pass_at_k": 0.6964285714285714,
+          "sampled_tokens": 1452.90625
+        },
+        "4": {
+          "pass_at_k": 0.7357142857142858,
+          "sampled_tokens": 2905.8125
+        },
+        "8": {
+          "pass_at_k": 0.75,
+          "sampled_tokens": 5811.625
+        }
+      },
+      "gated": {
+        "1": {
+          "pass_at_k": 0.6015625,
+          "sampled_tokens": 730.140625
+        },
+        "2": {
+          "pass_at_k": 0.7053571428571429,
+          "sampled_tokens": 1460.28125
+        },
+        "4": {
+          "pass_at_k": 0.7794642857142857,
+          "sampled_tokens": 2920.5625
+        },
+        "8": {
+          "pass_at_k": 0.875,
+          "sampled_tokens": 5841.125
+        }
+      }
+    },
+    "73": {
+      "fixed": {
+        "1": {
+          "pass_at_k": 0.5703125,
+          "sampled_tokens": 761.0
+        },
+        "2": {
+          "pass_at_k": 0.6785714285714286,
+          "sampled_tokens": 1522.0
+        },
+        "4": {
+          "pass_at_k": 0.7446428571428572,
+          "sampled_tokens": 3044.0
+        },
+        "8": {
+          "pass_at_k": 0.8125,
+          "sampled_tokens": 6088.0
+        }
+      },
+      "gated": {
+        "1": {
+          "pass_at_k": 0.609375,
+          "sampled_tokens": 767.8984375
+        },
+        "2": {
+          "pass_at_k": 0.6830357142857143,
+          "sampled_tokens": 1535.796875
+        },
+        "4": {
+          "pass_at_k": 0.7178571428571429,
+          "sampled_tokens": 3071.59375
+        },
+        "8": {
+          "pass_at_k": 0.75,
+          "sampled_tokens": 6143.1875
+        }
+      }
+    }
+  },
+  "mean_across_seeds": {
+    "fixed": {
+      "1": {
+        "pass_at_k": 0.58203125,
+        "sampled_tokens": 743.7265625
+      },
+      "2": {
+        "pass_at_k": 0.6875,
+        "sampled_tokens": 1487.453125
+      },
+      "4": {
+        "pass_at_k": 0.7401785714285715,
+        "sampled_tokens": 2974.90625
+      },
+      "8": {
+        "pass_at_k": 0.78125,
+        "sampled_tokens": 5949.8125
+      }
+    },
+    "gated": {
+      "1": {
+        "pass_at_k": 0.60546875,
+        "sampled_tokens": 749.01953125
+      },
+      "2": {
+        "pass_at_k": 0.6941964285714286,
+        "sampled_tokens": 1498.0390625
+      },
+      "4": {
+        "pass_at_k": 0.7486607142857142,
+        "sampled_tokens": 2996.078125
+      },
+      "8": {
+        "pass_at_k": 0.8125,
+        "sampled_tokens": 5992.15625
+      }
+    }
+  },
+  "gated_minus_fixed": {
+    "1": {
+      "pass_at_k": {
+        "mean": 0.0234375,
+        "paired_question_bootstrap95": [
+          -0.00390625,
+          0.05078125
+        ]
+      },
+      "sampled_tokens": {
+        "mean": 5.29296875,
+        "paired_question_bootstrap95": [
+          -1.62890625,
+          13.08203125
+        ]
+      }
+    },
+    "2": {
+      "pass_at_k": {
+        "mean": 0.006696428571428572,
+        "paired_question_bootstrap95": [
+          -0.01785714285714286,
+          0.03348214285714286
+        ]
+      },
+      "sampled_tokens": {
+        "mean": 10.5859375,
+        "paired_question_bootstrap95": [
+          -3.2578125,
+          26.1640625
+        ]
+      }
+    },
+    "4": {
+      "pass_at_k": {
+        "mean": 0.008482142857142858,
+        "paired_question_bootstrap95": [
+          -0.024553571428571428,
+          0.049107142857142856
+        ]
+      },
+      "sampled_tokens": {
+        "mean": 21.171875,
+        "paired_question_bootstrap95": [
+          -6.515625,
+          52.328125
+        ]
+      }
+    },
+    "8": {
+      "pass_at_k": {
+        "mean": 0.03125,
+        "paired_question_bootstrap95": [
+          0.0,
+          0.09375
+        ]
+      },
+      "sampled_tokens": {
+        "mean": 42.34375,
+        "paired_question_bootstrap95": [
+          -13.03125,
+          104.65625
+        ]
+      }
+    }
+  },
+  "diagnostics": {
+    "41": {
+      "fixed": {
+        "truncated": 0,
+        "extract_failures": 0
+      },
+      "gated": {
+        "truncated": 0,
+        "extract_failures": 0
+      }
+    },
+    "73": {
+      "fixed": {
+        "truncated": 2,
+        "extract_failures": 2
+      },
+      "gated": {
+        "truncated": 0,
+        "extract_failures": 0
+      }
+    }
+  },
+  "cost_definition": "expected generated tokens in k sampled responses per question"
+}

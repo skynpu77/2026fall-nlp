@@ -1,0 +1,1800 @@
+{
+  "source_archive": "B6-Qwen7B-Full-Results.tar.gz",
+  "source_archive_sha256": "5adad19df9f8a3d2fd4ea2bea0a077db99e4411535b26041e2192853ffcc1ab4",
+  "selected_files": 357,
+  "selected_bytes": 173379896,
+  "excluded_categories": [
+    "Qwen 7B base-model weights",
+    "nested b6-6h-full.tar.gz",
+    "optimizer.pt and checkpoint trainer state",
+    "duplicate tokenizer files",
+    "pilot adapter weights and raw pilot batches"
+  ],
+  "files": [
+    {
+      "source": "reruns/qwen7b_v5_gc/qwen7b.json",
+      "bytes": 2185,
+      "path": "model/qwen7b.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/analyze.py",
+      "bytes": 19812,
+      "path": "source/first_code/analyze.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/collect_prior.py",
+      "bytes": 1855,
+      "path": "source/first_code/collect_prior.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/core.py",
+      "bytes": 2624,
+      "path": "source/first_code/core.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/fetch_sources.py",
+      "bytes": 2329,
+      "path": "source/first_code/fetch_sources.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/freeze.py",
+      "bytes": 9831,
+      "path": "source/first_code/freeze.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/generate.py",
+      "bytes": 15876,
+      "path": "source/first_code/generate.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/grading.py",
+      "bytes": 1244,
+      "path": "source/first_code/grading.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/prepare_minimum.py",
+      "bytes": 1740,
+      "path": "source/first_code/prepare_minimum.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/requirements.txt",
+      "bytes": 273,
+      "path": "source/first_code/requirements.txt"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/runtime.py",
+      "bytes": 1995,
+      "path": "source/first_code/runtime.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/sample.py",
+      "bytes": 3693,
+      "path": "source/first_code/sample.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/spec.py",
+      "bytes": 1865,
+      "path": "source/first_code/spec.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/code/train_confirm.py",
+      "bytes": 16822,
+      "path": "source/first_code/train_confirm.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/inputs/pilot48/manifest.json",
+      "bytes": 574,
+      "path": "source/first_inputs/pilot48/manifest.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/inputs/pilot48/pilot.jsonl",
+      "bytes": 14117,
+      "path": "source/first_inputs/pilot48/pilot.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/inputs/sealed_48h/dev.jsonl",
+      "bytes": 24406,
+      "path": "source/first_inputs/sealed_48h/dev.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/inputs/sealed_48h/easy.jsonl",
+      "bytes": 53256,
+      "path": "source/first_inputs/sealed_48h/easy.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/inputs/sealed_48h/hard.jsonl",
+      "bytes": 109628,
+      "path": "source/first_inputs/sealed_48h/hard.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/inputs/sealed_48h/manifest.json",
+      "bytes": 3351,
+      "path": "source/first_inputs/sealed_48h/manifest.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/inputs/sealed_48h/svamp.jsonl",
+      "bytes": 264628,
+      "path": "source/first_inputs/sealed_48h/svamp.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/data/dev.jsonl",
+      "bytes": 24406,
+      "path": "source/first/run/data/dev.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/data/easy.jsonl",
+      "bytes": 9772,
+      "path": "source/first/run/data/easy.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/data/hard.jsonl",
+      "bytes": 21622,
+      "path": "source/first/run/data/hard.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/data/manifest.json",
+      "bytes": 1503,
+      "path": "source/first/run/data/manifest.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/data/svamp.jsonl",
+      "bytes": 19090,
+      "path": "source/first/run/data/svamp.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/train_data/manifest.json",
+      "bytes": 991,
+      "path": "source/first/run/train_data/manifest.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/train_data/train.jsonl",
+      "bytes": 14117,
+      "path": "source/first/run/train_data/train.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training_check.json",
+      "bytes": 117,
+      "path": "formal/first/run/training_check.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/engine_check.json",
+      "bytes": 131,
+      "path": "formal/first/run/engine_check.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training/s41/D/adapter/adapter_config.json",
+      "bytes": 836,
+      "path": "formal/first/run/training/s41/D/adapter/adapter_config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training/s41/D/adapter/adapter_model.safetensors",
+      "bytes": 40400200,
+      "path": "formal/first/run/training/s41/D/adapter/adapter_model.safetensors"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training/s41/E/adapter/adapter_config.json",
+      "bytes": 836,
+      "path": "formal/first/run/training/s41/E/adapter/adapter_config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training/s41/E/adapter/adapter_model.safetensors",
+      "bytes": 40400200,
+      "path": "formal/first/run/training/s41/E/adapter/adapter_model.safetensors"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training/s73/E/adapter/adapter_config.json",
+      "bytes": 836,
+      "path": "formal/first/run/training/s73/E/adapter/adapter_config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training/s73/E/adapter/adapter_model.safetensors",
+      "bytes": 40400200,
+      "path": "formal/first/run/training/s73/E/adapter/adapter_model.safetensors"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training/s73/D/adapter/adapter_config.json",
+      "bytes": 836,
+      "path": "formal/first/run/training/s73/D/adapter/adapter_config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training/s73/D/adapter/adapter_model.safetensors",
+      "bytes": 40400200,
+      "path": "formal/first/run/training/s73/D/adapter/adapter_model.safetensors"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/training_coverage.json",
+      "bytes": 10219,
+      "path": "formal/first/run/training_coverage.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s41/D/hard/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/00000.json.gz",
+      "bytes": 35227,
+      "path": "formal/first/run/evaluation/s41/D/hard/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/00001.json.gz",
+      "bytes": 43998,
+      "path": "formal/first/run/evaluation/s41/D/hard/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/00002.json.gz",
+      "bytes": 44127,
+      "path": "formal/first/run/evaluation/s41/D/hard/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/00003.json.gz",
+      "bytes": 36984,
+      "path": "formal/first/run/evaluation/s41/D/hard/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/00004.json.gz",
+      "bytes": 59986,
+      "path": "formal/first/run/evaluation/s41/D/hard/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/00005.json.gz",
+      "bytes": 53480,
+      "path": "formal/first/run/evaluation/s41/D/hard/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/00006.json.gz",
+      "bytes": 48840,
+      "path": "formal/first/run/evaluation/s41/D/hard/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/00007.json.gz",
+      "bytes": 54741,
+      "path": "formal/first/run/evaluation/s41/D/hard/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/hard/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s41/D/hard/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/easy/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s41/D/easy/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/easy/00000.json.gz",
+      "bytes": 14873,
+      "path": "formal/first/run/evaluation/s41/D/easy/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/easy/00001.json.gz",
+      "bytes": 10504,
+      "path": "formal/first/run/evaluation/s41/D/easy/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/easy/00002.json.gz",
+      "bytes": 12149,
+      "path": "formal/first/run/evaluation/s41/D/easy/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/easy/00003.json.gz",
+      "bytes": 14778,
+      "path": "formal/first/run/evaluation/s41/D/easy/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/easy/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s41/D/easy/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s41/D/svamp/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/00000.json.gz",
+      "bytes": 6457,
+      "path": "formal/first/run/evaluation/s41/D/svamp/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/00001.json.gz",
+      "bytes": 6833,
+      "path": "formal/first/run/evaluation/s41/D/svamp/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/00002.json.gz",
+      "bytes": 7654,
+      "path": "formal/first/run/evaluation/s41/D/svamp/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/00003.json.gz",
+      "bytes": 5301,
+      "path": "formal/first/run/evaluation/s41/D/svamp/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/00004.json.gz",
+      "bytes": 7262,
+      "path": "formal/first/run/evaluation/s41/D/svamp/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/00005.json.gz",
+      "bytes": 7103,
+      "path": "formal/first/run/evaluation/s41/D/svamp/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/00006.json.gz",
+      "bytes": 6546,
+      "path": "formal/first/run/evaluation/s41/D/svamp/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/00007.json.gz",
+      "bytes": 9018,
+      "path": "formal/first/run/evaluation/s41/D/svamp/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/D/svamp/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s41/D/svamp/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s41/E/hard/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/00000.json.gz",
+      "bytes": 36103,
+      "path": "formal/first/run/evaluation/s41/E/hard/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/00001.json.gz",
+      "bytes": 44254,
+      "path": "formal/first/run/evaluation/s41/E/hard/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/00002.json.gz",
+      "bytes": 45723,
+      "path": "formal/first/run/evaluation/s41/E/hard/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/00003.json.gz",
+      "bytes": 35968,
+      "path": "formal/first/run/evaluation/s41/E/hard/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/00004.json.gz",
+      "bytes": 62619,
+      "path": "formal/first/run/evaluation/s41/E/hard/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/00005.json.gz",
+      "bytes": 53421,
+      "path": "formal/first/run/evaluation/s41/E/hard/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/00006.json.gz",
+      "bytes": 50209,
+      "path": "formal/first/run/evaluation/s41/E/hard/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/00007.json.gz",
+      "bytes": 55140,
+      "path": "formal/first/run/evaluation/s41/E/hard/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/hard/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s41/E/hard/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/easy/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s41/E/easy/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/easy/00000.json.gz",
+      "bytes": 14068,
+      "path": "formal/first/run/evaluation/s41/E/easy/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/easy/00001.json.gz",
+      "bytes": 11759,
+      "path": "formal/first/run/evaluation/s41/E/easy/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/easy/00002.json.gz",
+      "bytes": 12517,
+      "path": "formal/first/run/evaluation/s41/E/easy/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/easy/00003.json.gz",
+      "bytes": 14547,
+      "path": "formal/first/run/evaluation/s41/E/easy/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/easy/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s41/E/easy/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s41/E/svamp/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/00000.json.gz",
+      "bytes": 6723,
+      "path": "formal/first/run/evaluation/s41/E/svamp/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/00001.json.gz",
+      "bytes": 6824,
+      "path": "formal/first/run/evaluation/s41/E/svamp/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/00002.json.gz",
+      "bytes": 7458,
+      "path": "formal/first/run/evaluation/s41/E/svamp/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/00003.json.gz",
+      "bytes": 5145,
+      "path": "formal/first/run/evaluation/s41/E/svamp/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/00004.json.gz",
+      "bytes": 6669,
+      "path": "formal/first/run/evaluation/s41/E/svamp/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/00005.json.gz",
+      "bytes": 6899,
+      "path": "formal/first/run/evaluation/s41/E/svamp/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/00006.json.gz",
+      "bytes": 6483,
+      "path": "formal/first/run/evaluation/s41/E/svamp/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/00007.json.gz",
+      "bytes": 9469,
+      "path": "formal/first/run/evaluation/s41/E/svamp/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s41/E/svamp/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s41/E/svamp/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s73/E/hard/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/00000.json.gz",
+      "bytes": 34641,
+      "path": "formal/first/run/evaluation/s73/E/hard/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/00001.json.gz",
+      "bytes": 44884,
+      "path": "formal/first/run/evaluation/s73/E/hard/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/00002.json.gz",
+      "bytes": 43397,
+      "path": "formal/first/run/evaluation/s73/E/hard/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/00003.json.gz",
+      "bytes": 37625,
+      "path": "formal/first/run/evaluation/s73/E/hard/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/00004.json.gz",
+      "bytes": 60309,
+      "path": "formal/first/run/evaluation/s73/E/hard/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/00005.json.gz",
+      "bytes": 53952,
+      "path": "formal/first/run/evaluation/s73/E/hard/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/00006.json.gz",
+      "bytes": 47942,
+      "path": "formal/first/run/evaluation/s73/E/hard/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/00007.json.gz",
+      "bytes": 55924,
+      "path": "formal/first/run/evaluation/s73/E/hard/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/hard/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s73/E/hard/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/easy/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s73/E/easy/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/easy/00000.json.gz",
+      "bytes": 14411,
+      "path": "formal/first/run/evaluation/s73/E/easy/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/easy/00001.json.gz",
+      "bytes": 12299,
+      "path": "formal/first/run/evaluation/s73/E/easy/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/easy/00002.json.gz",
+      "bytes": 12633,
+      "path": "formal/first/run/evaluation/s73/E/easy/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/easy/00003.json.gz",
+      "bytes": 14759,
+      "path": "formal/first/run/evaluation/s73/E/easy/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/easy/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s73/E/easy/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s73/E/svamp/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/00000.json.gz",
+      "bytes": 7056,
+      "path": "formal/first/run/evaluation/s73/E/svamp/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/00001.json.gz",
+      "bytes": 6193,
+      "path": "formal/first/run/evaluation/s73/E/svamp/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/00002.json.gz",
+      "bytes": 7385,
+      "path": "formal/first/run/evaluation/s73/E/svamp/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/00003.json.gz",
+      "bytes": 5147,
+      "path": "formal/first/run/evaluation/s73/E/svamp/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/00004.json.gz",
+      "bytes": 7299,
+      "path": "formal/first/run/evaluation/s73/E/svamp/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/00005.json.gz",
+      "bytes": 7081,
+      "path": "formal/first/run/evaluation/s73/E/svamp/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/00006.json.gz",
+      "bytes": 6535,
+      "path": "formal/first/run/evaluation/s73/E/svamp/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/00007.json.gz",
+      "bytes": 9095,
+      "path": "formal/first/run/evaluation/s73/E/svamp/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/E/svamp/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s73/E/svamp/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s73/D/hard/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/00000.json.gz",
+      "bytes": 35731,
+      "path": "formal/first/run/evaluation/s73/D/hard/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/00001.json.gz",
+      "bytes": 44367,
+      "path": "formal/first/run/evaluation/s73/D/hard/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/00002.json.gz",
+      "bytes": 45706,
+      "path": "formal/first/run/evaluation/s73/D/hard/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/00003.json.gz",
+      "bytes": 36841,
+      "path": "formal/first/run/evaluation/s73/D/hard/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/00004.json.gz",
+      "bytes": 58050,
+      "path": "formal/first/run/evaluation/s73/D/hard/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/00005.json.gz",
+      "bytes": 52056,
+      "path": "formal/first/run/evaluation/s73/D/hard/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/00006.json.gz",
+      "bytes": 48572,
+      "path": "formal/first/run/evaluation/s73/D/hard/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/00007.json.gz",
+      "bytes": 57255,
+      "path": "formal/first/run/evaluation/s73/D/hard/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/hard/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s73/D/hard/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/easy/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s73/D/easy/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/easy/00000.json.gz",
+      "bytes": 14484,
+      "path": "formal/first/run/evaluation/s73/D/easy/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/easy/00001.json.gz",
+      "bytes": 10890,
+      "path": "formal/first/run/evaluation/s73/D/easy/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/easy/00002.json.gz",
+      "bytes": 12257,
+      "path": "formal/first/run/evaluation/s73/D/easy/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/easy/00003.json.gz",
+      "bytes": 14551,
+      "path": "formal/first/run/evaluation/s73/D/easy/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/easy/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s73/D/easy/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/config.json",
+      "bytes": 941,
+      "path": "formal/first/run/evaluation/s73/D/svamp/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/00000.json.gz",
+      "bytes": 6417,
+      "path": "formal/first/run/evaluation/s73/D/svamp/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/00001.json.gz",
+      "bytes": 6999,
+      "path": "formal/first/run/evaluation/s73/D/svamp/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/00002.json.gz",
+      "bytes": 7539,
+      "path": "formal/first/run/evaluation/s73/D/svamp/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/00003.json.gz",
+      "bytes": 5308,
+      "path": "formal/first/run/evaluation/s73/D/svamp/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/00004.json.gz",
+      "bytes": 7088,
+      "path": "formal/first/run/evaluation/s73/D/svamp/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/00005.json.gz",
+      "bytes": 7015,
+      "path": "formal/first/run/evaluation/s73/D/svamp/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/00006.json.gz",
+      "bytes": 6541,
+      "path": "formal/first/run/evaluation/s73/D/svamp/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/00007.json.gz",
+      "bytes": 9070,
+      "path": "formal/first/run/evaluation/s73/D/svamp/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/evaluation/s73/D/svamp/complete.json",
+      "bytes": 51,
+      "path": "formal/first/run/evaluation/s73/D/svamp/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/case_index.json",
+      "bytes": 81987,
+      "path": "formal/first/run/report/case_index.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/per_seed.csv",
+      "bytes": 23427,
+      "path": "formal/first/run/report/per_seed.csv"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/comparison.json",
+      "bytes": 129275,
+      "path": "formal/first/run/report/comparison.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/pareto.pdf",
+      "bytes": 17029,
+      "path": "formal/first/run/report/pareto.pdf"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/pareto.png",
+      "bytes": 59572,
+      "path": "formal/first/run/report/pareto.png"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/pass_at_k.pdf",
+      "bytes": 17986,
+      "path": "formal/first/run/report/pass_at_k.pdf"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/pass_at_k.png",
+      "bytes": 97843,
+      "path": "formal/first/run/report/pass_at_k.png"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/training_curves.pdf",
+      "bytes": 19721,
+      "path": "formal/first/run/report/training_curves.pdf"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/training_curves.png",
+      "bytes": 370555,
+      "path": "formal/first/run/report/training_curves.png"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/README.md",
+      "bytes": 1067,
+      "path": "formal/first/run/report/README.md"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/first/run/report/coverage.json",
+      "bytes": 176,
+      "path": "formal/first/run/report/coverage.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/code/analyze.py",
+      "bytes": 19825,
+      "path": "source/hard256_code/analyze.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/code/core.py",
+      "bytes": 2624,
+      "path": "source/hard256_code/core.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/code/generate.py",
+      "bytes": 15876,
+      "path": "source/hard256_code/generate.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/code/grading.py",
+      "bytes": 1244,
+      "path": "source/hard256_code/grading.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/code/replication.py",
+      "bytes": 3328,
+      "path": "source/hard256_code/replication.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/code/runtime.py",
+      "bytes": 1995,
+      "path": "source/hard256_code/runtime.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/code/sample.py",
+      "bytes": 3693,
+      "path": "source/hard256_code/sample.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/code/spec.py",
+      "bytes": 1842,
+      "path": "source/hard256_code/spec.py"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/data/manifest.json",
+      "bytes": 512,
+      "path": "source/hard256/run/data/manifest.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/data/hard.jsonl",
+      "bytes": 88006,
+      "path": "source/hard256/run/data/hard.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/engine_check.json",
+      "bytes": 131,
+      "path": "formal/hard256/run/engine_check.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/config.json",
+      "bytes": 941,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00000.json.gz",
+      "bytes": 71895,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00001.json.gz",
+      "bytes": 61540,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00002.json.gz",
+      "bytes": 52708,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00003.json.gz",
+      "bytes": 52474,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00004.json.gz",
+      "bytes": 54860,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00005.json.gz",
+      "bytes": 58476,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00006.json.gz",
+      "bytes": 56309,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00007.json.gz",
+      "bytes": 49167,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00008.json.gz",
+      "bytes": 48209,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00008.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00009.json.gz",
+      "bytes": 49268,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00009.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00010.json.gz",
+      "bytes": 49810,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00010.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00011.json.gz",
+      "bytes": 48908,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00011.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00012.json.gz",
+      "bytes": 60089,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00012.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00013.json.gz",
+      "bytes": 56938,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00013.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00014.json.gz",
+      "bytes": 52896,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00014.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00015.json.gz",
+      "bytes": 61990,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00015.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00016.json.gz",
+      "bytes": 40734,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00016.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00017.json.gz",
+      "bytes": 52504,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00017.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00018.json.gz",
+      "bytes": 45955,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00018.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00019.json.gz",
+      "bytes": 50211,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00019.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00020.json.gz",
+      "bytes": 49285,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00020.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00021.json.gz",
+      "bytes": 50077,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00021.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00022.json.gz",
+      "bytes": 45501,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00022.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00023.json.gz",
+      "bytes": 59798,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00023.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00024.json.gz",
+      "bytes": 73004,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00024.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00025.json.gz",
+      "bytes": 40814,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00025.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00026.json.gz",
+      "bytes": 47230,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00026.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00027.json.gz",
+      "bytes": 41720,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00027.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00028.json.gz",
+      "bytes": 47453,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00028.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00029.json.gz",
+      "bytes": 37625,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00029.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00030.json.gz",
+      "bytes": 36872,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00030.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/00031.json.gz",
+      "bytes": 43510,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/00031.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/D/hard/complete.json",
+      "bytes": 53,
+      "path": "formal/hard256/run/evaluation/s41/D/hard/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/config.json",
+      "bytes": 941,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00000.json.gz",
+      "bytes": 68807,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00001.json.gz",
+      "bytes": 63312,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00002.json.gz",
+      "bytes": 53354,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00003.json.gz",
+      "bytes": 54388,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00004.json.gz",
+      "bytes": 55784,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00005.json.gz",
+      "bytes": 60588,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00006.json.gz",
+      "bytes": 54211,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00007.json.gz",
+      "bytes": 47771,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00008.json.gz",
+      "bytes": 48463,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00008.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00009.json.gz",
+      "bytes": 47570,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00009.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00010.json.gz",
+      "bytes": 46355,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00010.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00011.json.gz",
+      "bytes": 47613,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00011.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00012.json.gz",
+      "bytes": 59703,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00012.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00013.json.gz",
+      "bytes": 55705,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00013.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00014.json.gz",
+      "bytes": 55620,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00014.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00015.json.gz",
+      "bytes": 60285,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00015.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00016.json.gz",
+      "bytes": 38623,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00016.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00017.json.gz",
+      "bytes": 57702,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00017.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00018.json.gz",
+      "bytes": 44988,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00018.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00019.json.gz",
+      "bytes": 52641,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00019.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00020.json.gz",
+      "bytes": 48648,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00020.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00021.json.gz",
+      "bytes": 49882,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00021.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00022.json.gz",
+      "bytes": 44951,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00022.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00023.json.gz",
+      "bytes": 59358,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00023.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00024.json.gz",
+      "bytes": 73548,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00024.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00025.json.gz",
+      "bytes": 42293,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00025.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00026.json.gz",
+      "bytes": 47654,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00026.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00027.json.gz",
+      "bytes": 42240,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00027.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00028.json.gz",
+      "bytes": 46044,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00028.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00029.json.gz",
+      "bytes": 37837,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00029.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00030.json.gz",
+      "bytes": 36299,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00030.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/00031.json.gz",
+      "bytes": 43143,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/00031.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s41/E/hard/complete.json",
+      "bytes": 53,
+      "path": "formal/hard256/run/evaluation/s41/E/hard/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/config.json",
+      "bytes": 941,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00000.json.gz",
+      "bytes": 70699,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00001.json.gz",
+      "bytes": 61439,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00002.json.gz",
+      "bytes": 52219,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00003.json.gz",
+      "bytes": 52612,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00004.json.gz",
+      "bytes": 51862,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00005.json.gz",
+      "bytes": 57881,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00006.json.gz",
+      "bytes": 53750,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00007.json.gz",
+      "bytes": 46577,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00008.json.gz",
+      "bytes": 50530,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00008.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00009.json.gz",
+      "bytes": 48872,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00009.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00010.json.gz",
+      "bytes": 48689,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00010.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00011.json.gz",
+      "bytes": 47012,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00011.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00012.json.gz",
+      "bytes": 55838,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00012.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00013.json.gz",
+      "bytes": 56049,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00013.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00014.json.gz",
+      "bytes": 55744,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00014.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00015.json.gz",
+      "bytes": 61034,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00015.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00016.json.gz",
+      "bytes": 41591,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00016.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00017.json.gz",
+      "bytes": 55233,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00017.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00018.json.gz",
+      "bytes": 44353,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00018.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00019.json.gz",
+      "bytes": 50042,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00019.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00020.json.gz",
+      "bytes": 49270,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00020.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00021.json.gz",
+      "bytes": 48242,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00021.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00022.json.gz",
+      "bytes": 46005,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00022.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00023.json.gz",
+      "bytes": 60234,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00023.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00024.json.gz",
+      "bytes": 74054,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00024.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00025.json.gz",
+      "bytes": 41897,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00025.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00026.json.gz",
+      "bytes": 46140,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00026.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00027.json.gz",
+      "bytes": 45498,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00027.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00028.json.gz",
+      "bytes": 44523,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00028.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00029.json.gz",
+      "bytes": 37806,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00029.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00030.json.gz",
+      "bytes": 37845,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00030.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/00031.json.gz",
+      "bytes": 44365,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/00031.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/E/hard/complete.json",
+      "bytes": 53,
+      "path": "formal/hard256/run/evaluation/s73/E/hard/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/config.json",
+      "bytes": 941,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00000.json.gz",
+      "bytes": 71180,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00000.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00001.json.gz",
+      "bytes": 61332,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00001.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00002.json.gz",
+      "bytes": 53562,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00002.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00003.json.gz",
+      "bytes": 53277,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00003.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00004.json.gz",
+      "bytes": 50742,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00004.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00005.json.gz",
+      "bytes": 59176,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00005.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00006.json.gz",
+      "bytes": 57076,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00006.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00007.json.gz",
+      "bytes": 47446,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00007.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00008.json.gz",
+      "bytes": 48135,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00008.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00009.json.gz",
+      "bytes": 48654,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00009.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00010.json.gz",
+      "bytes": 45694,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00010.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00011.json.gz",
+      "bytes": 49220,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00011.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00012.json.gz",
+      "bytes": 57660,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00012.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00013.json.gz",
+      "bytes": 52928,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00013.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00014.json.gz",
+      "bytes": 53843,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00014.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00015.json.gz",
+      "bytes": 60750,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00015.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00016.json.gz",
+      "bytes": 38159,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00016.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00017.json.gz",
+      "bytes": 55974,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00017.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00018.json.gz",
+      "bytes": 44419,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00018.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00019.json.gz",
+      "bytes": 51074,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00019.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00020.json.gz",
+      "bytes": 46944,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00020.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00021.json.gz",
+      "bytes": 50503,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00021.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00022.json.gz",
+      "bytes": 46660,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00022.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00023.json.gz",
+      "bytes": 61498,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00023.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00024.json.gz",
+      "bytes": 69809,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00024.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00025.json.gz",
+      "bytes": 43323,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00025.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00026.json.gz",
+      "bytes": 46468,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00026.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00027.json.gz",
+      "bytes": 46656,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00027.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00028.json.gz",
+      "bytes": 46826,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00028.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00029.json.gz",
+      "bytes": 37966,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00029.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00030.json.gz",
+      "bytes": 37015,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00030.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/00031.json.gz",
+      "bytes": 45281,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/00031.json.gz"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/evaluation/s73/D/hard/complete.json",
+      "bytes": 53,
+      "path": "formal/hard256/run/evaluation/s73/D/hard/complete.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/report/independent_256.json",
+      "bytes": 46768,
+      "path": "formal/hard256/run/report/independent_256.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/report/combined_320.json",
+      "bytes": 46110,
+      "path": "formal/hard256/run/report/combined_320.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/report/coverage.json",
+      "bytes": 281,
+      "path": "formal/hard256/run/report/coverage.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/hard256/run/report/initial_64.json",
+      "bytes": 45412,
+      "path": "formal/hard256/run/report/initial_64.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-math500/comparison.json",
+      "bytes": 99693,
+      "path": "pilot/runs/b6-math500/comparison.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-math500/summary.csv",
+      "bytes": 6817,
+      "path": "pilot/runs/b6-math500/summary.csv"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-pass8-small/comparison.json",
+      "bytes": 4524,
+      "path": "pilot/runs/b6-pass8-small/comparison.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/screen_design.json",
+      "bytes": 477,
+      "path": "pilot/runs/cdtrial-expanded48/screen_design.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/screen_pool.json",
+      "bytes": 63195,
+      "path": "pilot/runs/cdtrial-expanded48/screen_pool.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed41/fixed.reproduce.log",
+      "bytes": 48446,
+      "path": "pilot/runs/cdtrial-expanded48/seed41/fixed.reproduce.log"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed41/fixed/run.json",
+      "bytes": 1055,
+      "path": "pilot/runs/cdtrial-expanded48/seed41/fixed/run.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed41/fixed/reward_groups.jsonl",
+      "bytes": 16948,
+      "path": "pilot/runs/cdtrial-expanded48/seed41/fixed/reward_groups.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed41/gated.reproduce.log",
+      "bytes": 48353,
+      "path": "pilot/runs/cdtrial-expanded48/seed41/gated.reproduce.log"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed41/gated/run.json",
+      "bytes": 1055,
+      "path": "pilot/runs/cdtrial-expanded48/seed41/gated/run.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed41/gated/reward_groups.jsonl",
+      "bytes": 16999,
+      "path": "pilot/runs/cdtrial-expanded48/seed41/gated/reward_groups.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed73/gated.reproduce.log",
+      "bytes": 48207,
+      "path": "pilot/runs/cdtrial-expanded48/seed73/gated.reproduce.log"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed73/gated/run.json",
+      "bytes": 1055,
+      "path": "pilot/runs/cdtrial-expanded48/seed73/gated/run.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed73/gated/reward_groups.jsonl",
+      "bytes": 16976,
+      "path": "pilot/runs/cdtrial-expanded48/seed73/gated/reward_groups.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed73/fixed.reproduce.log",
+      "bytes": 48542,
+      "path": "pilot/runs/cdtrial-expanded48/seed73/fixed.reproduce.log"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed73/fixed/run.json",
+      "bytes": 1055,
+      "path": "pilot/runs/cdtrial-expanded48/seed73/fixed/run.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/cdtrial-expanded48/seed73/fixed/reward_groups.jsonl",
+      "bytes": 16972,
+      "path": "pilot/runs/cdtrial-expanded48/seed73/fixed/reward_groups.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/screen45-aligned2048/validation_plan.json",
+      "bytes": 12761,
+      "path": "pilot/runs/screen45-aligned2048/validation_plan.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed41/grpo.reproduce.log",
+      "bytes": 44572,
+      "path": "pilot/runs/b6-baselines48/seed41/grpo.reproduce.log"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed41/grpo/run.json",
+      "bytes": 1049,
+      "path": "pilot/runs/b6-baselines48/seed41/grpo/run.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed41/grpo/reward_groups.jsonl",
+      "bytes": 16264,
+      "path": "pilot/runs/b6-baselines48/seed41/grpo/reward_groups.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed41/dr.reproduce.log",
+      "bytes": 44537,
+      "path": "pilot/runs/b6-baselines48/seed41/dr.reproduce.log"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed41/dr/run.json",
+      "bytes": 1045,
+      "path": "pilot/runs/b6-baselines48/seed41/dr/run.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed41/dr/reward_groups.jsonl",
+      "bytes": 16270,
+      "path": "pilot/runs/b6-baselines48/seed41/dr/reward_groups.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed73/dr.reproduce.log",
+      "bytes": 44541,
+      "path": "pilot/runs/b6-baselines48/seed73/dr.reproduce.log"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed73/dr/run.json",
+      "bytes": 1045,
+      "path": "pilot/runs/b6-baselines48/seed73/dr/run.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed73/dr/reward_groups.jsonl",
+      "bytes": 16274,
+      "path": "pilot/runs/b6-baselines48/seed73/dr/reward_groups.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed73/grpo.reproduce.log",
+      "bytes": 44492,
+      "path": "pilot/runs/b6-baselines48/seed73/grpo.reproduce.log"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed73/grpo/run.json",
+      "bytes": 1049,
+      "path": "pilot/runs/b6-baselines48/seed73/grpo/run.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-pilot/runs/b6-baselines48/seed73/grpo/reward_groups.jsonl",
+      "bytes": 16275,
+      "path": "pilot/runs/b6-baselines48/seed73/grpo/reward_groups.jsonl"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/design.json",
+      "bytes": 277,
+      "path": "pilot/runs/svamp100/design.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed41/grpo/eval/config.json",
+      "bytes": 437,
+      "path": "pilot/runs/svamp100/seed41/grpo/eval/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed41/grpo/checkpoint.json",
+      "bytes": 83,
+      "path": "pilot/runs/svamp100/seed41/grpo/checkpoint.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed41/dr/checkpoint.json",
+      "bytes": 83,
+      "path": "pilot/runs/svamp100/seed41/dr/checkpoint.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed41/dr/eval/config.json",
+      "bytes": 435,
+      "path": "pilot/runs/svamp100/seed41/dr/eval/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed41/fixed/checkpoint.json",
+      "bytes": 83,
+      "path": "pilot/runs/svamp100/seed41/fixed/checkpoint.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed41/fixed/eval/config.json",
+      "bytes": 438,
+      "path": "pilot/runs/svamp100/seed41/fixed/eval/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed41/gated/checkpoint.json",
+      "bytes": 83,
+      "path": "pilot/runs/svamp100/seed41/gated/checkpoint.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed41/gated/eval/config.json",
+      "bytes": 438,
+      "path": "pilot/runs/svamp100/seed41/gated/eval/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed73/grpo/checkpoint.json",
+      "bytes": 83,
+      "path": "pilot/runs/svamp100/seed73/grpo/checkpoint.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed73/grpo/eval/config.json",
+      "bytes": 437,
+      "path": "pilot/runs/svamp100/seed73/grpo/eval/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed73/dr/checkpoint.json",
+      "bytes": 83,
+      "path": "pilot/runs/svamp100/seed73/dr/checkpoint.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed73/dr/eval/config.json",
+      "bytes": 435,
+      "path": "pilot/runs/svamp100/seed73/dr/eval/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed73/fixed/checkpoint.json",
+      "bytes": 83,
+      "path": "pilot/runs/svamp100/seed73/fixed/checkpoint.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed73/fixed/eval/config.json",
+      "bytes": 438,
+      "path": "pilot/runs/svamp100/seed73/fixed/eval/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed73/gated/checkpoint.json",
+      "bytes": 83,
+      "path": "pilot/runs/svamp100/seed73/gated/checkpoint.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/seed73/gated/eval/config.json",
+      "bytes": 438,
+      "path": "pilot/runs/svamp100/seed73/gated/eval/config.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/comparison.json",
+      "bytes": 3971,
+      "path": "pilot/runs/svamp100/comparison.json"
+    },
+    {
+      "source": "reruns/qwen7b_v5_gc/pilot/b6-svamp-1h/runs/svamp100/summary.csv",
+      "bytes": 666,
+      "path": "pilot/runs/svamp100/summary.csv"
+    },
+    {
+      "source": "qwen7b_v5_gc.log",
+      "bytes": 222389,
+      "path": "logs/qwen7b_v5_gc.log"
+    },
+    {
+      "source": "qwen7b_pilot.log",
+      "bytes": 533801,
+      "path": "logs/qwen7b_pilot.log"
+    },
+    {
+      "source": "smoke_v5_gc.log",
+      "bytes": 20180,
+      "path": "logs/smoke_v5_gc.log"
+    }
+  ]
+}

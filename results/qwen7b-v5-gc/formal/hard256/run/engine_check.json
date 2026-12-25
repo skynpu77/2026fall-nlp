@@ -1,0 +1,9 @@
+{
+  "backend": "transformers:4.51.3",
+  "seeded_replay": true,
+  "scored_prefixes": [
+    32,
+    64
+  ],
+  "adapter_load": true
+}

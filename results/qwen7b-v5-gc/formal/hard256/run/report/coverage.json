@@ -1,0 +1,7 @@
+{
+  "new_responses": 8192,
+  "reused_responses": 2048,
+  "new_decode_seconds": 30923.101880734786,
+  "independent_sha256": "83399118a0ac68638f7fa50e185b9588742b94769c9a1400a0abdbc151c014df",
+  "combined_sha256": "c4c42ad28248bd46d5bf18bef838f4be2510c1764f824c5e5b3667cbc900b833"
+}

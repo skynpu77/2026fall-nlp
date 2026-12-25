@@ -1,0 +1,11 @@
+# Start from an image with CUDA-enabled PyTorch 2.5 or 2.6 installed.
+transformers==4.51.3
+trl==0.18.2
+accelerate==1.6.0
+peft==0.15.2
+datasets==3.5.0
+huggingface-hub==0.36.2
+tokenizers==0.21.4
+math-verify==0.7.0
+latex2sympy2-extended==1.10.1
+antlr4-python3-runtime==4.13.2

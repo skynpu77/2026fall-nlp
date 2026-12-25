@@ -1,0 +1,20 @@
+{
+  "arm": "gated",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "seed": 35128,
+  "batch": 16,
+  "draws": 2,
+  "caps": [
+    2048
+  ],
+  "data_hash": "fa8978aa176d04375b22a801a5d706b8e955278eb4012a54aa7ca157ced87426",
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "hardware": {
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "gpu_gib": 39.49,
+    "torch": "2.5.1+cu124",
+    "cuda": "12.4"
+  }
+}

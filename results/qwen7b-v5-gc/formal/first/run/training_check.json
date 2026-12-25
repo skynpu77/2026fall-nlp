@@ -1,0 +1,6 @@
+{
+  "identical_rollouts": true,
+  "max_tensor_abs_diff": 0.0,
+  "resumed_from_step": 2,
+  "compared_final_step": 6
+}

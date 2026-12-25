@@ -1,0 +1,38 @@
+{
+  "arm": "grpo",
+  "data": "data-cdtrial-expanded48",
+  "split": "pilot",
+  "steps": 96,
+  "cap": 2048,
+  "micro": 1,
+  "weight": 0.2,
+  "scale": 128,
+  "seed": 41,
+  "out": "runs/b6-baselines48/seed41/grpo",
+  "hardware": {
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "gpu_gib": 39.49,
+    "torch": "2.5.1+cu124",
+    "cuda": "12.4"
+  },
+  "manifest": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "data_revisions": {
+      "openai/gsm8k": "740312add88f781978c0658806c59bc2815b9866",
+      "DigitalLearningGmbH/MATH-lighteval": "0530c78699ea5e8eb5530600900e1f328b48acad"
+    },
+    "initial_hash": "18c8aae7bb04d370b9433b35624e8f1962dd65d65344ab6fc2594436805e6422",
+    "hashes": {
+      "pilot": "a5fa0d45f48a0679dc3149270ec6e7d447449f3c307ebe6abc45dd49e62bfdf0"
+    },
+    "screened": 192,
+    "selected_new": 24,
+    "older_rows": 24,
+    "total_groups": 48,
+    "medium": 24,
+    "easy": 24
+  },
+  "local_model": "/root/autodl-tmp/B6-Qwen7B/reruns/Qwen2.5-7B-Instruct",
+  "group": 8
+}

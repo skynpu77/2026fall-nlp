@@ -1,0 +1,13 @@
+{
+  "dataset": "fa8978aa176d04375b22a801a5d706b8e955278eb4012a54aa7ca157ced87426",
+  "seed": 35128,
+  "draws": 2,
+  "cap": 2048,
+  "batch_prompts": 16,
+  "device": {
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "gpu_gib": 39.49,
+    "torch": "2.5.1+cu124",
+    "cuda": "12.4"
+  }
+}
